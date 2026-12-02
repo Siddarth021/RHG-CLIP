@@ -1,0 +1,41 @@
+================================================================================
+BTP FINAL PROJECT SUBMISSION: OVERLEAF LINKS (LINK SHARING ENABLED)
+================================================================================
+
+PROJECT TITLE:
+A Few-Shot Class Incremental Learning Method Using Graph Neural Networks
+(Reproduction of ACHG-CLIP and Proposed RHG-CLIP Architecture)
+
+STUDENT DETAILS:
+Name        : G Siddarth
+Roll Number : S20240010080
+Batch       : BRP06
+Institute   : Indian Institute of Information Technology, Sri City (IIIT Sri City)
+Guided By   : Dr. Rajendra Prasath (Associate Professor, IIIT Sri City)
+
+--------------------------------------------------------------------------------
+1. OVERLEAF PROJECT LINKS
+--------------------------------------------------------------------------------
+
+1. Presentation Slides Overleaf Link (13-Slide Beamer Presentation):
+   https://www.overleaf.com/project/6b098cd0372c6a1bac739982/share#5bb1983cff9b4b093015412dc52f04bd6ca4f00614510421
+
+2. Research Paper Overleaf Link (10-Page IEEE Conference Paper):
+   https://www.overleaf.com/project/6b098b77ae127b34362ffb21/share#0881e1e9fa73da43e59281fecbbd93d9e962f0c55363634c
+
+Note: Link sharing is enabled on both Overleaf projects (viewable directly
+via the share links above without login barriers).
+
+--------------------------------------------------------------------------------
+2. CORRESPONDING LOCAL REPOSITORY FILES (SOURCE & COMPILED PDF)
+--------------------------------------------------------------------------------
+
+- Presentation Slides:
+  * LaTeX Source : 4_presentation/main.tex
+  * Compiled PDF : 4_presentation/main.pdf
+
+- Research Paper:
+  * LaTeX Source : 3_paper/conference_101719.tex
+  * Compiled PDF : 3_paper/conference_101719.pdf
+  * Figures/Tables: 3_paper/figures/
+================================================================================

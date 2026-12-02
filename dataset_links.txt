@@ -1,0 +1,61 @@
+================================================================================
+BTP FINAL PROJECT SUBMISSION: DATASET LINKS & PREPARATION SUMMARY
+================================================================================
+
+PROJECT TITLE:
+A Few-Shot Class Incremental Learning Method Using Graph Neural Networks
+(Reproduction of ACHG-CLIP and Proposed RHG-CLIP Architecture)
+
+--------------------------------------------------------------------------------
+1. BENCHMARK DATASETS
+--------------------------------------------------------------------------------
+
+1. CIFAR-100
+   - Official Website : https://www.cs.toronto.edu/~kriz/cifar.html
+   - Direct Archive   : https://www.cs.toronto.edu/~kriz/cifar-100-python.tar.gz
+   - Dataset Spec     : 60,000 RGB images (32x32), 100 classes
+   - FSCIL Protocol   : 60 base classes + 8 incremental sessions (5-way 5-shot)
+   - Local Path       : datasets/cifar-100-python/
+   - Preparation      : Auto-downloaded by torchvision on first run, or extract
+                        `cifar-100-python.tar.gz` into `datasets/`.
+
+2. miniImageNet
+   - Paper Reference  : Vinyals et al., "Matching Networks for One Shot Learning", NeurIPS 2016
+   - Kaggle Dataset   : https://www.kaggle.com/datasets/arjunashok33/miniimagenet
+   - Official Drive   : https://drive.google.com/drive/folders/11LxZCQj2FRCs0JTsf_dafvTHqFn2yGSN
+   - Dataset Spec     : 60,000 RGB images (84x84), 100 classes (600 images/class)
+   - FSCIL Protocol   : 60 base classes + 8 incremental sessions (5-way 5-shot)
+   - Local Path       : datasets/miniimagenet/images/<class_id>/*.jpg
+   - Preparation      : Download & extract archive into `datasets/miniimagenet/images/`.
+                        `MiniImageNetDataset` in `data/datasets.py` deterministically
+                        assigns the first 500 images/class to train and remaining 100
+                        images/class to test.
+
+3. CUB-200-2011 (Caltech-UCSD Birds-200-2011)
+   - Official Website : https://www.vision.caltech.edu/datasets/cub_200_2011/
+   - Caltech Repository: https://data.caltech.edu/records/65de6-vp158
+   - Direct Archive   : https://data.caltech.edu/records/65de6-vp158/files/CUB_200_2011.tgz
+   - Dataset Spec     : 11,788 RGB images (224x224), 200 fine-grained bird species
+   - FSCIL Protocol   : 100 base classes + 10 incremental sessions (10-way 5-shot)
+   - Local Path       : datasets/CUB_200_2011/
+   - Preparation      : Extract `CUB_200_2011.tgz` into `datasets/` so `images/`,
+                        `images.txt`, `train_test_split.txt`, and `classes.txt` live
+                        under `datasets/CUB_200_2011/`.
+
+--------------------------------------------------------------------------------
+2. BASELINE BENCHMARK SESSION SPLITS & PRETRAINED BACKBONES
+--------------------------------------------------------------------------------
+
+- CEC Official FSCIL Session Splits (used by Comp-FSCIL):
+  https://github.com/icoz69/CEC-CVPR2021/tree/master/data/index_list
+  (Also bundled locally under `Comp_FSCIL/data/index_list/`)
+
+- Pretrained Vision-Language Backbones (Hugging Face Transformers):
+  * CLIP ViT-L/14 (ACHG-CLIP & RHG-CLIP):
+    https://huggingface.co/openai/clip-vit-large-patch14
+  * CLIP ViT-B/16 (CPE-CLIP baseline):
+    https://huggingface.co/openai/clip-vit-base-patch16
+
+For full step-by-step preprocessing, directory verification, and execution
+commands, see `README.txt` (Sections 4, 5, 8, and 9).
+================================================================================
