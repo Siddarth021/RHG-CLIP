@@ -1,0 +1,27 @@
+{
+  "started": "2026-10-12 12:10:31",
+  "seed": 42,
+  "datasets": [
+    "cifar100",
+    "miniimagenet",
+    "cub200"
+  ],
+  "architectures": [
+    "improved",
+    "reproduced"
+  ],
+  "protocol": {
+    "base_epochs": 3,
+    "incremental_epochs": 5,
+    "incremental_batch_size": 4,
+    "optimizer": "lion",
+    "lr": 0.000325
+  },
+  "current": "improved/cifar100/base",
+  "cells": {
+    "improved/cifar100/base": {
+      "status": "running",
+      "started": "2026-10-12 12:10:31"
+    }
+  }
+}

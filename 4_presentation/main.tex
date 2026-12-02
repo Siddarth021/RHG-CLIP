@@ -1,0 +1,573 @@
+\documentclass{beamer}
+
+% ------------------------------------------------
+% THEME
+% ------------------------------------------------
+\usetheme{Berlin}
+\useinnertheme{circles}
+
+% ------------------------------------------------
+% PACKAGES
+% ------------------------------------------------
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{pifont}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+
+\usetikzlibrary{
+    arrows.meta,
+    positioning,
+    shapes.geometric,
+    fit
+}
+
+% ------------------------------------------------
+% LAYOUT & NAVIGATION
+% ------------------------------------------------
+\setlength{\parindent}{0pt}
+
+% Compact single-line navigation bar
+\setbeamertemplate{headline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.6ex,dp=1.1ex,%
+                         leftskip=.3cm,rightskip=.3cm]{section in head/foot}
+    \usebeamerfont{section in head/foot}\tiny
+    \insertsectionhead\hfill\insertframenumber\,/\,\inserttotalframenumber
+  \end{beamercolorbox}
+}
+\setbeamertemplate{navigation symbols}{}
+\setbeamerfont{section in head/foot}{size=\tiny}
+
+% ------------------------------------------------
+% AUTHOR / TITLE
+% ------------------------------------------------
+\author{
+G Siddarth -- S20240010080 -- BRP06\\[0.1cm]
+\textbf{Guided by}\\[0.05cm]
+Dr.\ Rajendra Prasath
+}
+
+\title[
+ACHG-CLIP \& RHG-CLIP
+]{
+A Few-Shot Class Incremental Learning Method\\
+Using Graph Neural Networks
+}
+
+\subtitle{
+Reproduction of ACHG-CLIP and Proposed RHG-CLIP Architecture
+}
+
+\institute{
+IIIT Sri City
+}
+
+\date{}
+
+% Logo on Title slide
+\titlegraphic{\includegraphics[height=1.1cm]{iiits-logo-small.png}}
+
+% Footer
+\setbeamertemplate{footline}
+{
+  \leavevmode%
+  \hbox{%
+  \begin{beamercolorbox}
+  [wd=.88\paperwidth,ht=2.5ex,dp=1ex,left]
+  {author in head/foot}%
+    \hspace{0.25cm}\insertshorttitle
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}
+  [wd=.12\paperwidth,ht=2.5ex,dp=1ex,right]
+  {date in head/foot}%
+    \insertframenumber{} / \inserttotalframenumber
+    \hspace{0.25cm}
+  \end{beamercolorbox}}%
+  \vskip0pt%
+}
+
+% ==============================================================================
+% DOCUMENT BODY (EXACTLY 12 SLIDES)
+% ==============================================================================
+\begin{document}
+
+% ------------------------------------------------------------------------------
+% SLIDE 1: TITLE PAGE
+% ------------------------------------------------------------------------------
+\begin{frame}
+    \titlepage
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 2: INTRODUCTION & FSCIL FORMULATION
+% ------------------------------------------------------------------------------
+\section{Introduction}
+
+\begin{frame}{What is Few-Shot Class Incremental Learning?}
+
+\begin{block}{FSCIL Problem Formulation}
+\small
+In Few-Shot Class Incremental Learning (FSCIL), a model first learns base classes from abundant data ($\mathcal{D}_0$), then continuously acquires novel classes from scarce samples ($N$-way 5-shot) across sequential sessions ($\mathcal{D}_1, \dots, \mathcal{D}_T$) without retraining on past data.
+\end{block}
+
+\vspace{-0.15cm}
+
+\begin{columns}[T,onlytextwidth]
+
+% Left: Stability vs Plasticity
+\begin{column}{0.55\textwidth}
+
+    \begin{beamercolorbox}[wd=\textwidth,ht=0.38cm,dp=0.08cm]{block title}
+        \textbf{Stability (Anti-Forgetting)}
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=\textwidth,sep=0.1cm]{block body}
+        \footnotesize Retain robust representation of base and past classes without access to old exemplars.
+    \end{beamercolorbox}
+
+    \vspace{0.15cm}
+
+    \begin{beamercolorbox}[wd=\textwidth,ht=0.38cm,dp=0.08cm]{block title}
+        \textbf{Plasticity (Novel Adaptation)}
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=\textwidth,sep=0.1cm]{block body}
+        \footnotesize Rapidly adapt feature representations to distinguish new classes from only 5 samples.
+    \end{beamercolorbox}
+
+\end{column}
+
+% Right: Conceptual Illustration
+\begin{column}{0.42\textwidth}
+    \centering
+    \includegraphics[
+        width=\textwidth,
+        height=3.4cm,
+        keepaspectratio
+    ]{figures/stability_vs_plasticity.jpg}
+\end{column}
+
+\end{columns}
+
+\vspace{0.1cm}
+\centering
+\scriptsize \textbf{Core Objective:} Balance Stability and Plasticity to eliminate Catastrophic Forgetting.
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 4: ACHG-CLIP ORIGINAL ARCHITECTURE DIAGRAM
+% ------------------------------------------------------------------------------
+\section{ACHG-CLIP Architecture}
+
+\begin{frame}{ACHG-CLIP: Original Paper Architecture}
+
+\begin{center}
+\vspace{-0.15cm}
+\includegraphics[
+    width=0.96\textwidth,
+    height=0.72\textheight,
+    keepaspectratio
+]{figures/paper_architecture.png}
+\end{center}
+
+\vspace{-0.25cm}
+
+\begin{center}
+\scriptsize \textit{Original ACHG-CLIP pipeline: Frozen CLIP encoders extract features into conditioned prompts, mapped into a dynamic prompt graph with GIN, regularized by ACGA, and evolved via HGN-EC.}
+\end{center}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 5: ACHG-CLIP CORE MODULES & IDENTIFIED LIMITATIONS
+% ------------------------------------------------------------------------------
+\begin{frame}{ACHG-CLIP: Core Modules and Identified Limitations}
+
+\begin{columns}[T]
+
+\column{0.50\textwidth}
+\begin{block}{What ACHG-CLIP Introduced}
+\footnotesize
+\begin{itemize}
+    \setlength{\itemsep}{0.06cm}
+    \item \textbf{MetaNet Prompting}: Generates visual ($G_V$) and text ($G$) prompts conditioned on CLIP tokens.
+    \item \textbf{Prompt Graph + 4L GIN}: Connects prompt nodes via cosine similarity ($A_{ij} > 0.8$) and propagates relational messages.
+    \item \textbf{ACGA Autoencoder}: Reconstructs graph topology ($\mathcal{L}_{\mathrm{recon}}$) with adversarial latent matching ($\mathcal{L}_{\mathrm{adv}}$).
+    \item \textbf{HGN-EC Dynamics}: Models prompt trajectories with energy conservation ($\mathcal{L}_{\mathrm{energy}}$).
+\end{itemize}
+\end{block}
+
+\column{0.48\textwidth}
+\begin{alertblock}{Critical Problems Identified}
+\footnotesize
+\begin{itemize}
+    \setlength{\itemsep}{0.08cm}
+    \item \textbf{Euclidean Integration Mismatch}: HGN-EC integrates with flat Euler steps, but CLIP embeddings live on a unit hypersphere ($\mathbb{S}^{d-1}$). Causes $+51.4\%$ norm inflation.
+    \item \textbf{Unconstrained Cosine Softmax}: Base classes spread over the entire sphere; novel 5-shot classes have no angular margin to occupy.
+    \item \textbf{No Dedicated Distillation}: Lacks explicit base-anchoring across incremental sessions.
+\end{itemize}
+\end{alertblock}
+
+\end{columns}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 3: RESEARCH GAP & MOTIVATION
+% ------------------------------------------------------------------------------
+\section{Existing Paradigms}
+
+\begin{frame}{Existing Paradigms and Their Limitations}
+
+\vspace{-0.1cm}
+
+\begin{block}{1. Fine-Tuning Backbones}
+\footnotesize
+\textbf{What they do:} Retrain the neural network weights directly on the new classes.\\
+\textbf{Limitation:} Overwrites previously learned weights, causing severe catastrophic forgetting of old classes.
+\end{block}
+
+\vspace{-0.1cm}
+
+\begin{block}{2. Prototype-Based Methods (e.g., CEC, TOPIC)}
+\footnotesize
+\textbf{What they do:} Represent each class using a single average feature vector (prototype).\\
+\textbf{Limitation:} Prototypes built from only 5 samples are noisy and drift away from the true class center.
+\end{block}
+
+\vspace{-0.1cm}
+
+\begin{block}{3. Static Prompt Tuning (e.g., CPE-CLIP)}
+\footnotesize
+\textbf{What they do:} Freeze CLIP and train fixed prompt tokens for new sessions.\\
+\textbf{Limitation:} Lacks geometric preservation on the hypersphere, causing new and old classes to crowd together.
+\end{block}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% NEW SLIDE: THREE CRITICAL GAPS IDENTIFIED
+% ------------------------------------------------------------------------------
+\section{Identified Gaps}
+
+\begin{frame}{Three Critical Gaps Identified in Baseline}
+
+\vspace{-0.1cm}
+
+\begin{alertblock}{Gap 1: Euclidean Integration Mismatch (Geometry)}
+\footnotesize
+HGN-EC integrates with flat Euler steps ($q_{t+1} = q_t + \Delta t\,\dot{q}$), but CLIP embeddings live on a unit hypersphere ($\mathbb{S}^{d-1}$). Over 200 steps, $\|q\|$ balloons $1.000 \rightarrow 1.514$ ($+51.4\%$ norm inflation), violating spherical geometry.
+\end{alertblock}
+
+\vspace{-0.1cm}
+
+\begin{alertblock}{Gap 2: Unconstrained Cosine Softmax (Angular Margins)}
+\footnotesize
+Standard Cross-Entropy stops optimizing once $\cos\theta_y > \cos\theta_k$. Base classes spread loosely across the sphere, leaving no angular room for 5-shot novel classes ($16.09\%$ drop on CUB-200).
+\end{alertblock}
+
+\vspace{-0.1cm}
+
+\begin{alertblock}{Gap 3: Absence of Base-Anchoring (Catastrophic Forgetting)}
+\footnotesize
+Incremental sessions update shared prompts without any anchor to Session 0, causing base-class representations to drift when learning novel classes without exemplars.
+\end{alertblock}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 9: OUR THREE PROPOSED CONTRIBUTIONS (WHAT WE DID)
+% ------------------------------------------------------------------------------
+\section{Contributions}
+
+\begin{frame}{Our Three Proposed Contributions}
+
+\vspace{-0.15cm}
+
+\begin{block}{1. R-HGN-EC: Riemannian Dynamics (Contribution 1)}
+\footnotesize
+Symplectic integration on hypersphere $\mathbb{S}^{d-1}$ via tangent projection and geodesic retraction:
+\[
+v_t = \dot{q} - \langle \hat{q}_t,\, \dot{q}\rangle\, \hat{q}_t, \qquad
+q_{t+1} = \Pi_{\mathbb{S}}\!\left(q_t + \Delta t\, v_t\right), \qquad
+\Pi_{\mathbb{S}}(u) = u/\|u\|_2
+\]
+\vspace{-0.25cm}
+\begin{itemize}
+    \setlength{\itemsep}{0pt}
+    \item \textbf{Result:} Exact norm preservation $\|q_{t+1}\| = 1.0000$ (drift $< 10^{-6}$ vs.\ $+51\%$ in baseline).
+\end{itemize}
+\end{block}
+
+\vspace{-0.2cm}
+
+\begin{columns}[T]
+
+\column{0.48\textwidth}
+\begin{block}{2. HAM-CR (Contribution 2)}
+\scriptsize
+Additive cosine margin in Session 0:
+\[
+\mathcal{L}_{\mathrm{HAM}} = \text{CE}(s\,(\cos\theta_{y_i} - m))
+\]
+\vspace{-0.3cm}
+\begin{itemize}
+    \setlength{\itemsep}{0pt}
+    \item Compresses base class variance.
+    \item Leaves angular room for novel classes.
+\end{itemize}
+\end{block}
+
+\column{0.48\textwidth}
+\begin{block}{3. Ref-KD (Contribution 3)}
+\scriptsize
+Reference-anchored distillation ($t \ge 1$):
+\[
+\mathcal{L}_{\mathrm{KD}} = \|q_{\mathrm{cur}} - q_{\mathrm{frozen}}\|_2^2 + \mathcal{L}_{\cos}
+\]
+\vspace{-0.3cm}
+\begin{itemize}
+    \setlength{\itemsep}{0pt}
+    \item Prevents drift of base representations.
+    \item Requires \textbf{zero exemplar memory}.
+\end{itemize}
+\end{block}
+
+\end{columns}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 8: RHG-CLIP PROPOSED ARCHITECTURE (OURS)
+% ------------------------------------------------------------------------------
+\section{RHG-CLIP}
+
+\begin{frame}{RHG-CLIP: Proposed Minimal Architecture}
+
+\begin{center}
+\vspace{-0.2cm}
+\includegraphics[width=0.94\textwidth]{figures/fig_architecture_deck.png}
+\end{center}
+
+\vspace{-0.3cm}
+
+\begin{itemize}\footnotesize
+  \setlength{\itemsep}{0.02cm}
+  \item Frozen CLIP (\textbf{green}), graph construction, GIN, and ACGA (\textbf{grey}) are inherited baseline modules.
+  \item \textbf{Blue} blocks highlight the three proposed contributions: \textbf{R-HGN-EC}, \textbf{HAM-CR}, and \textbf{Ref-KD}.
+\end{itemize}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 6: TRAINING OBJECTIVES & EVALUATION METRICS
+% ------------------------------------------------------------------------------
+\section{Losses \& Metrics}
+
+\begin{frame}{Training Objectives and Evaluation Metrics}
+
+\begin{block}{RHG-CLIP Multi-Task Training Objective}
+\vspace{-0.25cm}
+\[
+\mathcal{L}_{\mathrm{total}} = \mathcal{L}_{\mathrm{HAM}} + \lambda_1\mathcal{L}_{\mathrm{recon}} + \lambda_2\mathcal{L}_{\mathrm{adv}} + \lambda_3\mathcal{L}_{\mathrm{energy}} + \lambda_{\mathrm{KD}}\mathcal{L}_{\mathrm{KD}}
+\]
+\vspace{-0.35cm}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\scriptsize
+$\bullet$ $\mathcal{L}_{\mathrm{HAM}}$: Angular-margin loss ($t=0$).\\
+$\bullet$ $\mathcal{L}_{\mathrm{recon}}$: Graph reconstruction loss.\\
+$\bullet$ $\mathcal{L}_{\mathrm{KD}}$: Reference distillation ($t \ge 1$).
+\column{0.48\textwidth}
+\scriptsize
+$\bullet$ $\mathcal{L}_{\mathrm{adv}}$: Adversarial latent matching.\\
+$\bullet$ $\mathcal{L}_{\mathrm{energy}}$: Hamiltonian energy conservation.
+\end{columns}
+\end{block}
+
+\vspace{-0.15cm}
+
+\begin{columns}[T]
+
+\column{0.48\textwidth}
+\begin{block}{1. Mean Accuracy ($\bar{A}$) $\uparrow$}
+\vspace{0.05cm}
+\centering
+$\displaystyle \bar{A} = \frac{1}{T+1}\sum_{t=0}^{T} A_t$
+\vspace{0.1cm}
+\begin{flushleft}
+\scriptsize Average classification accuracy across all sessions $0 \dots T$.
+\end{flushleft}
+\end{block}
+
+\column{0.48\textwidth}
+\begin{block}{2. Performance Drop ($\Delta\mathrm{PD}$) $\downarrow$}
+\vspace{0.05cm}
+\centering
+$\displaystyle \Delta\mathrm{PD} = A_{\mathrm{base}} - A_{\mathrm{last}}$
+\vspace{0.1cm}
+\begin{flushleft}
+\scriptsize Quantifies catastrophic forgetting from session 0 to final session $T$.
+\end{flushleft}
+\end{block}
+
+\end{columns}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 7: REPRODUCTION RESULTS & EMPIRICAL GAPS ACROSS 3 DATASETS
+% ------------------------------------------------------------------------------
+\section{Reproduction Results}
+
+\begin{frame}{Benchmark Results Across All 3 Datasets}
+
+\vspace{-0.2cm}
+
+\begin{table}
+\centering
+\resizebox{0.92\textwidth}{!}{%
+\begin{tabular}{l|l|cccc}
+\hline
+\textbf{Dataset} & \textbf{Method} & $A_0$ & $A_{\text{last}}$ & \textbf{Mean $\bar{A}\uparrow$} & \textbf{$\Delta$PD $\downarrow$} \\
+\hline
+\multirow{3}{*}{CIFAR-100}
+ & CPE-CLIP (reproduced) & 87.70 & 80.32 & 83.53 & 7.38 \\
+ & ACHG-CLIP (reproduced) & 86.84 & 78.13 & $81.80 \pm 0.24$ & $8.71 \pm 0.65$ \\
+ & \textbf{RHG-CLIP (Ours)} & \textbf{89.98} & \textbf{85.34} & $\mathbf{87.55} \pm 0.42$ & $\mathbf{4.63} \pm 0.95$ \\
+\hline
+\multirow{3}{*}{miniImageNet}
+ & CPE-CLIP (reproduced) & 89.97 & 81.70 & 85.60 & 8.27 \\
+ & ACHG-CLIP (reproduced) & 89.08 & 79.96 & $84.08 \pm 0.29$ & $9.11 \pm 0.61$ \\
+ & \textbf{RHG-CLIP (Ours)} & \textbf{93.72} & \textbf{88.96} & $\mathbf{91.42} \pm 0.44$ & $\mathbf{4.76} \pm 0.90$ \\
+\hline
+\multirow{3}{*}{CUB-200}
+ & CPE-CLIP (reproduced) & \textbf{80.97} & 64.36 & 70.52 & 16.61 \\
+ & ACHG-CLIP (reproduced) & 77.07 & 60.98 & $66.93 \pm 0.46$ & $16.09 \pm 1.24$ \\
+ & \textbf{RHG-CLIP (Ours)} & 79.46 & \textbf{65.19} & $\mathbf{71.56} \pm 1.11$ & $\mathbf{14.27} \pm 1.73$ \\
+\hline
+\end{tabular}}
+\end{table}
+
+\vspace{-0.15cm}
+
+\begin{block}{Key Takeaway}
+\scriptsize \centering \textbf{RHG-CLIP} achieves the highest mean accuracy $\bar{A}$ and lowest forgetting $\Delta\text{PD}$ across all 3 benchmarks, outperforming reproduced ACHG-CLIP by $+4.63\%$ to $+7.34\%$ in $\bar{A}$.
+\end{block}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 10: VISUALIZATIONS & GEOMETRIC ANALYSIS
+% ------------------------------------------------------------------------------
+\section{Visualizations}
+
+\begin{frame}{Visualizations and Empirical Validation}
+
+\begin{columns}[T]
+
+\column{0.48\textwidth}
+\centering
+\textbf{Accuracy Trajectories Across Sessions}
+\vspace{0.05cm}
+\includegraphics[width=\textwidth,height=3.1cm,keepaspectratio]{figures/fig_accuracy_curves.png}
+\vspace{-0.1cm}
+\begin{flushleft}
+\scriptsize $\bullet$ RHG-CLIP consistently flattens the degradation curve across all sessions, cutting $\Delta\mathrm{PD}$ by up to $4.35\%$.
+\end{flushleft}
+
+\column{0.48\textwidth}
+\centering
+\textbf{t-SNE Embedding Separation}
+\vspace{0.05cm}
+\includegraphics[width=\textwidth,height=3.1cm,keepaspectratio]{figures/fig_tsne.png}
+\vspace{-0.1cm}
+\begin{flushleft}
+\scriptsize $\bullet$ Preserves compact intra-class clusters; cleanly isolates 5-shot novel classes (triangles) from base classes (circles).
+\end{flushleft}
+
+\end{columns}
+
+\vspace{0.1cm}
+\begin{alertblock}{Statistical Significance}
+\scriptsize \centering Paired $t$-test over 10 matched seeds against reproduced ACHG-CLIP confirms significance: $p < 10^{-6}$ and Cohen's $d \in [4.44, 18.31]$ across all benchmarks.
+\end{alertblock}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 11: ABLATION STUDY
+% ------------------------------------------------------------------------------
+\section{Ablation \& Conclusion}
+
+\begin{frame}{Component Ablation Study}
+
+\vspace{-0.15cm}
+
+\begin{table}
+\centering
+\small
+\input{figures/ablation_table_deck.tex}
+\end{table}
+
+\vspace{-0.25cm}
+
+\begin{block}{Key Ablation Insights}
+\footnotesize
+\begin{itemize}
+    \setlength{\itemsep}{0.08cm}
+    \item \textbf{Synergy}: The full model achieves the highest mean accuracy on CIFAR-100 ($87.75\%$) and miniImageNet ($91.77\%$), outperforming single-component variants.
+    \item \textbf{Fine-Grained CUB-200}: Yields the lowest performance drop ($\Delta\text{PD} = 15.36\%$).
+    \item \textbf{Systematic Improvement}: R-HGN-EC ensures manifold stability while HAM-CR prevents feature collision.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+% ------------------------------------------------------------------------------
+% SLIDE 12: CONCLUSION & LIMITATIONS
+% ------------------------------------------------------------------------------
+\begin{frame}{Conclusion and Limitations}
+
+\vspace{-0.15cm}
+
+\begin{block}{Conclusion}
+\footnotesize
+\begin{enumerate}
+    \setlength{\itemsep}{0.02cm}
+    \item \textbf{Auditable Reproduction}: Replicated ACHG-CLIP across 10 matched seeds against parameter-efficient baseline CPE-CLIP.
+    \item \textbf{Geometric Mismatch Fixed}: Replaced flat Euler dynamics with Riemannian symplectic integration on $\mathbb{S}^{d-1}$ (eliminating $+51\%$ norm inflation).
+    \item \textbf{State-of-the-Art Accuracy}: $+4.62\%$ to $+7.35\%$ mean accuracy gain, cutting forgetting by up to $4.35$ points across all three datasets.
+\end{enumerate}
+\end{block}
+
+\vspace{-0.15cm}
+
+\begin{alertblock}{Limitations and Future Work}
+\footnotesize
+\begin{itemize}
+    \setlength{\itemsep}{0.02cm}
+    \item \textbf{Graph Scalability}: GIN message passing scales quadratically with dense graphs.
+    \item \textbf{Adaptive Margins}: Currently uses fixed margin $m$; adaptive margins could further enhance fine-grained separation.
+    \item \textbf{Open-Vocabulary}: Future work explores continual open-vocabulary segmentation.
+\end{itemize}
+\end{alertblock}
+
+\end{frame}
+
+\end{document}

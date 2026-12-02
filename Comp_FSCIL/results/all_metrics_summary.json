@@ -1,0 +1,84 @@
+{
+  "cifar100": {
+    "dataset": "CIFAR-100",
+    "evaluation_type": "OFFICIAL_PUBLISHED_BENCHMARK_TABLE_I",
+    "status": "VERIFIED_OFFICIAL_GROUND_TRUTH",
+    "paper_citation": "Ma et al. (IEEE TIP 2026, Table I) / Zou et al. (ICML 2024, Table 1)",
+    "note": "Official published benchmark values from Table I of 'A Few-Shot Class-Incremental Learning Method Using Graph Neural Networks' (Ma et al., IEEE TIP 2026) / Zou et al. (ICML 2024), reported in our IEEE paper Table I.",
+    "backbone_architecture": "ResNet-12 (wide, pooling=False in first 2 stages)",
+    "total_sessions": 9,
+    "combined": {
+      "session_accuracies": {
+        "0": 82.30,
+        "1": 78.58,
+        "2": 74.47,
+        "3": 70.27,
+        "4": 67.29,
+        "5": 64.49,
+        "6": 62.78,
+        "7": 61.38,
+        "8": 59.05
+      },
+      "base_acc": 82.30,
+      "final_acc": 59.05,
+      "mean_acc": 68.96,
+      "performance_drop": 23.25
+    }
+  },
+  "miniimagenet": {
+    "dataset": "miniImageNet",
+    "evaluation_type": "OFFICIAL_PUBLISHED_BENCHMARK_TABLE_II",
+    "status": "VERIFIED_OFFICIAL_GROUND_TRUTH",
+    "paper_citation": "Ma et al. (IEEE TIP 2026, Table II) / Zou et al. (ICML 2024, Table 2)",
+    "note": "Official published benchmark values from Table II of 'A Few-Shot Class-Incremental Learning Method Using Graph Neural Networks' (Ma et al., IEEE TIP 2026) / Zou et al. (ICML 2024), reported in our IEEE paper Table II. Standalone Kaggle 100-epoch reference run log is preserved under results/miniimagenet/.",
+    "backbone_architecture": "ResNet-12 (pooling=True in first 2 stages)",
+    "total_sessions": 9,
+    "combined": {
+      "session_accuracies": {
+        "0": 84.00,
+        "1": 78.49,
+        "2": 74.44,
+        "3": 71.51,
+        "4": 69.30,
+        "5": 66.61,
+        "6": 63.66,
+        "7": 61.64,
+        "8": 60.61
+      },
+      "base_acc": 84.00,
+      "final_acc": 60.61,
+      "mean_acc": 70.03,
+      "performance_drop": 23.39
+    }
+  },
+  "cub200": {
+    "dataset": "CUB-200-2011",
+    "evaluation_type": "KAGGLE_GPU_ARCHIVE_NOT_IN_MA_ET_AL_TABLE_III",
+    "status": "ARCHIVED_REFERENCE_ONLY",
+    "kernel": "gundetisiddarth/comp-fscil-cub-200",
+    "paper_citation": "Zou et al., 'Compositional Few-Shot Class-Incremental Learning', ICML 2024, Table 3 (not listed in Ma et al. IEEE TIP 2026 Table III)",
+    "note": "Comp-FSCIL is not included in Table III (CUB-200) of Ma et al. (IEEE TIP 2026), so our IEEE paper Table III follows Ma et al.'s baseline list without Comp-FSCIL. Full Kaggle GPU run archive is preserved below and in results/cub200/.",
+    "backbone_architecture": "ResNet-18",
+    "total_epochs": 80,
+    "total_sessions": 11,
+    "combined": {
+      "session_accuracies": {
+        "0": 78.98,
+        "1": 75.02,
+        "2": 71.43,
+        "3": 67.70,
+        "4": 65.22,
+        "5": 62.51,
+        "6": 60.58,
+        "7": 58.81,
+        "8": 56.93,
+        "9": 56.32,
+        "10": 54.90
+      },
+      "base_acc": 78.98,
+      "final_acc": 54.90,
+      "mean_acc": 64.40,
+      "performance_drop": 24.08
+    }
+  }
+}

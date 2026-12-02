@@ -1,0 +1,339 @@
+Starting CUB200 run. Logs and checkpoints will be saved to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100
+Copied configs/data/cub200.yaml to run directory.
+Copied configs/training.yaml to run directory.
+Copied configs/model/clip_backbone.yaml to run directory.
+
+Initializing CUB-200-2011 Data Manager with data_root=./datasets...
+Parallel multiprocessing: 16 workers, pin_memory=True, eval_batch_size=64
+Dataset availability: Verified.
+Base classes (Session 0): 100 classes
+Incremental classes: 100 classes total across 10 incremental sessions
+Total sessions: 11 (1 Base Session + 10 Incremental Sessions)
+Extracted 200 species names for CUB200.
+  First 5 species: ['Black footed Albatross', 'Laysan Albatross', 'Sooty Albatross', 'Groove billed Ani', 'Crested Auklet']
+
+Loading HuggingFace CLIPProcessor for ViT-L/14 (openai/clip-vit-large-patch14)...
+Sample CUB200 text prompts: ['a photo of a Black footed Albatross, a type of bird.', 'a photo of a Laysan Albatross, a type of bird.', 'a photo of a Sooty Albatross, a type of bird.']
+Selected CLIP Variant: ViT-L/14
+Building model...
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights: 100%|##########| 590/590 [00:00<00:00, 18667.23it/s]
+Total trainable parameters: 12,017,113
+RHG-CLIP Config: HAM-CR (margin=0.05, scale=100.0, label_smoothing=0.05), Riemannian HGN-EC=True
+Setting up TrainerConfig...
+Cosine Scheduler: 738 total base steps, 50 warmup steps, restart period 738
+Setting up Trainer...
+Setting up Patchifier...
+
+==================================================
+SESSION 0 (BASE TRAINING) - 3 epochs
+==================================================
+
+Epoch 1/3
+  Batch 0: Total Loss = 4.0676 | 0.0 ms/batch
+  Batch 20: Total Loss = 4.2113 | 445.0 ms/batch
+  Batch 40: Total Loss = 3.8369 | 438.9 ms/batch
+  Batch 60: Total Loss = 5.4791 | 439.3 ms/batch
+  Batch 80: Total Loss = 4.7614 | 439.2 ms/batch
+  Batch 100: Total Loss = 3.0933 | 439.8 ms/batch
+  Batch 120: Total Loss = 4.6220 | 440.0 ms/batch
+  Batch 140: Total Loss = 6.3487 | 440.0 ms/batch
+  Batch 160: Total Loss = 6.8959 | 439.6 ms/batch
+  Batch 180: Total Loss = 3.2981 | 440.0 ms/batch
+  Batch 200: Total Loss = 3.7274 | 440.0 ms/batch
+  Batch 220: Total Loss = 3.8539 | 439.6 ms/batch
+  Batch 240: Total Loss = 4.4719 | 440.1 ms/batch
+  Batch 260: Total Loss = 4.0215 | 439.9 ms/batch
+  Batch 280: Total Loss = 4.7053 | 439.7 ms/batch
+  Batch 300: Total Loss = 6.1366 | 440.1 ms/batch
+  Batch 320: Total Loss = 6.7915 | 439.8 ms/batch
+  Batch 340: Total Loss = 4.0468 | 439.9 ms/batch
+  Batch 360: Total Loss = 3.1513 | 439.9 ms/batch
+  Batch 380: Total Loss = 5.3533 | 439.7 ms/batch
+  Batch 400: Total Loss = 1.8972 | 439.7 ms/batch
+  Batch 420: Total Loss = 5.1561 | 440.0 ms/batch
+  Batch 440: Total Loss = 3.5116 | 439.9 ms/batch
+  Batch 460: Total Loss = 6.4243 | 439.7 ms/batch
+  Batch 480: Total Loss = 3.8934 | 440.0 ms/batch
+  Batch 500: Total Loss = 4.4138 | 439.9 ms/batch
+  Batch 520: Total Loss = 3.1989 | 445.8 ms/batch
+  Batch 540: Total Loss = 5.9956 | 439.8 ms/batch
+  Batch 560: Total Loss = 4.3752 | 440.0 ms/batch
+  Batch 580: Total Loss = 2.9055 | 439.8 ms/batch
+  Batch 600: Total Loss = 4.2890 | 440.0 ms/batch
+  Batch 620: Total Loss = 4.1339 | 439.8 ms/batch
+  Batch 640: Total Loss = 6.2215 | 439.7 ms/batch
+  Batch 660: Total Loss = 3.4293 | 440.0 ms/batch
+  Batch 680: Total Loss = 2.5795 | 439.9 ms/batch
+  Batch 700: Total Loss = 5.3676 | 439.9 ms/batch
+  Batch 720: Total Loss = 4.2947 | 439.6 ms/batch
+  Evaluating base session accuracy...
+  Epoch 1 Accuracy: 0.7523
+  --> New best accuracy! Saved best_checkpoint.pt
+
+Epoch 2/3
+  Batch 0: Total Loss = 3.4782 | 0.0 ms/batch
+  Batch 20: Total Loss = 2.9867 | 439.8 ms/batch
+  Batch 40: Total Loss = 3.6804 | 439.9 ms/batch
+  Batch 60: Total Loss = 2.6337 | 439.7 ms/batch
+  Batch 80: Total Loss = 5.5442 | 439.8 ms/batch
+  Batch 100: Total Loss = 4.0125 | 440.0 ms/batch
+  Batch 120: Total Loss = 5.5600 | 439.8 ms/batch
+  Batch 140: Total Loss = 3.0067 | 439.7 ms/batch
+  Batch 160: Total Loss = 2.1543 | 439.9 ms/batch
+  Batch 180: Total Loss = 4.3000 | 440.0 ms/batch
+  Batch 200: Total Loss = 4.8531 | 439.6 ms/batch
+  Batch 220: Total Loss = 5.9353 | 439.9 ms/batch
+  Batch 240: Total Loss = 3.3037 | 439.9 ms/batch
+  Batch 260: Total Loss = 6.3380 | 439.8 ms/batch
+  Batch 280: Total Loss = 3.1518 | 439.9 ms/batch
+  Batch 300: Total Loss = 2.3090 | 440.0 ms/batch
+  Batch 320: Total Loss = 2.4210 | 440.9 ms/batch
+  Batch 340: Total Loss = 2.8880 | 441.7 ms/batch
+  Batch 360: Total Loss = 5.7599 | 444.0 ms/batch
+  Batch 380: Total Loss = 6.3273 | 441.8 ms/batch
+  Batch 400: Total Loss = 5.9440 | 439.7 ms/batch
+  Batch 420: Total Loss = 1.9262 | 439.9 ms/batch
+  Batch 440: Total Loss = 3.9221 | 439.6 ms/batch
+  Batch 460: Total Loss = 5.1046 | 439.9 ms/batch
+  Batch 480: Total Loss = 4.4439 | 440.1 ms/batch
+  Batch 500: Total Loss = 5.6452 | 439.6 ms/batch
+  Batch 520: Total Loss = 3.7657 | 446.0 ms/batch
+  Batch 540: Total Loss = 5.6337 | 439.9 ms/batch
+  Batch 560: Total Loss = 1.7925 | 439.8 ms/batch
+  Batch 580: Total Loss = 3.6028 | 439.9 ms/batch
+  Batch 600: Total Loss = 6.1764 | 440.0 ms/batch
+  Batch 620: Total Loss = 4.2462 | 439.7 ms/batch
+  Batch 640: Total Loss = 3.9315 | 439.9 ms/batch
+  Batch 660: Total Loss = 3.3945 | 440.1 ms/batch
+  Batch 680: Total Loss = 3.8351 | 439.7 ms/batch
+  Batch 700: Total Loss = 6.2112 | 440.0 ms/batch
+  Batch 720: Total Loss = 7.6225 | 439.9 ms/batch
+  Evaluating base session accuracy...
+  Epoch 2 Accuracy: 0.7520
+
+Epoch 3/3
+  Batch 0: Total Loss = 1.4727 | 0.0 ms/batch
+  Batch 20: Total Loss = 7.6354 | 439.7 ms/batch
+  Batch 40: Total Loss = 5.3040 | 444.7 ms/batch
+  Batch 60: Total Loss = 4.5467 | 439.7 ms/batch
+  Batch 80: Total Loss = 1.1891 | 439.9 ms/batch
+  Batch 100: Total Loss = 4.1415 | 439.9 ms/batch
+  Batch 120: Total Loss = 5.7541 | 439.8 ms/batch
+  Batch 140: Total Loss = 4.5013 | 439.9 ms/batch
+  Batch 160: Total Loss = 5.0371 | 440.1 ms/batch
+  Batch 180: Total Loss = 2.9863 | 439.6 ms/batch
+  Batch 200: Total Loss = 4.2722 | 439.9 ms/batch
+  Batch 220: Total Loss = 5.1023 | 440.1 ms/batch
+  Batch 240: Total Loss = 1.4546 | 439.6 ms/batch
+  Batch 260: Total Loss = 3.4668 | 439.9 ms/batch
+  Batch 280: Total Loss = 5.2440 | 440.0 ms/batch
+  Batch 300: Total Loss = 5.0025 | 439.7 ms/batch
+  Batch 320: Total Loss = 2.6217 | 440.0 ms/batch
+  Batch 340: Total Loss = 3.8979 | 440.0 ms/batch
+  Batch 360: Total Loss = 3.5896 | 439.7 ms/batch
+  Batch 380: Total Loss = 2.4349 | 440.0 ms/batch
+  Batch 400: Total Loss = 3.6370 | 439.8 ms/batch
+  Batch 420: Total Loss = 2.9935 | 439.6 ms/batch
+  Batch 440: Total Loss = 4.7358 | 440.1 ms/batch
+  Batch 460: Total Loss = 4.6310 | 440.0 ms/batch
+  Batch 480: Total Loss = 6.9034 | 439.7 ms/batch
+  Batch 500: Total Loss = 4.0565 | 440.0 ms/batch
+  Batch 520: Total Loss = 3.3079 | 446.0 ms/batch
+  Batch 540: Total Loss = 6.0840 | 439.5 ms/batch
+  Batch 560: Total Loss = 6.3228 | 440.1 ms/batch
+  Batch 580: Total Loss = 3.5685 | 440.1 ms/batch
+  Batch 600: Total Loss = 1.9791 | 439.6 ms/batch
+  Batch 620: Total Loss = 5.6619 | 439.9 ms/batch
+  Batch 640: Total Loss = 3.5356 | 440.0 ms/batch
+  Batch 660: Total Loss = 3.2910 | 439.6 ms/batch
+  Batch 680: Total Loss = 6.2661 | 440.0 ms/batch
+  Batch 700: Total Loss = 4.4362 | 440.0 ms/batch
+  Batch 720: Total Loss = 3.2777 | 439.5 ms/batch
+  Evaluating base session accuracy...
+  Epoch 3 Accuracy: 0.7598
+  --> New best accuracy! Saved best_checkpoint.pt
+
+Session 0 Training completed in 1096.65 seconds.
+Extracted and anchored reference base representations for incremental distillation.
+Extracted 100 base visual prototypes (5 shots per class).
+Session 0 Accuracy (with Prototype Resonance gamma=0.0): 75.98%
+
+--- Starting Incremental Training & Evaluation ---
+
+==================================================
+SESSION 1
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/best_checkpoint.pt
+Training on session 1 (10 classes, cumulative seen=110)...
+  Batch 0: Total Loss = 1.1015 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.6148 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.3102 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.1926 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.0401 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_1.pt
+Updated prototype memory: 110 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 74.98%
+
+==================================================
+SESSION 2
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_1.pt
+Training on session 2 (10 classes, cumulative seen=120)...
+  Batch 0: Total Loss = 1.8797 | 0.0 ms/batch
+  Batch 0: Total Loss = 4.4319 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.5566 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.4760 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.0178 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_2.pt
+Updated prototype memory: 120 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 72.28%
+
+==================================================
+SESSION 3
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_2.pt
+Training on session 3 (10 classes, cumulative seen=130)...
+  Batch 0: Total Loss = 1.2034 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.2028 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.4855 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.5334 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.0684 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_3.pt
+Updated prototype memory: 130 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 71.35%
+
+==================================================
+SESSION 4
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_3.pt
+Training on session 4 (10 classes, cumulative seen=140)...
+  Batch 0: Total Loss = 1.1116 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.8866 | 0.0 ms/batch
+  Batch 0: Total Loss = 4.5876 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.1872 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.2682 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_4.pt
+Updated prototype memory: 140 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 68.86%
+
+==================================================
+SESSION 5
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_4.pt
+Training on session 5 (10 classes, cumulative seen=150)...
+  Batch 0: Total Loss = 1.6842 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.1600 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.8441 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.6198 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.0682 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_5.pt
+Updated prototype memory: 150 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 68.53%
+
+==================================================
+SESSION 6
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_5.pt
+Training on session 6 (10 classes, cumulative seen=160)...
+  Batch 0: Total Loss = 1.5172 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.4617 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.7601 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.0904 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.4238 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_6.pt
+Updated prototype memory: 160 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 68.23%
+
+==================================================
+SESSION 7
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_6.pt
+Training on session 7 (10 classes, cumulative seen=170)...
+  Batch 0: Total Loss = 1.7656 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.7550 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.2693 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.0164 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.2846 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_7.pt
+Updated prototype memory: 170 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 67.01%
+
+==================================================
+SESSION 8
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_7.pt
+Training on session 8 (10 classes, cumulative seen=180)...
+  Batch 0: Total Loss = 2.1727 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.4395 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.0214 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.6907 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.9184 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_8.pt
+Updated prototype memory: 180 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 66.84%
+
+==================================================
+SESSION 9
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_8.pt
+Training on session 9 (10 classes, cumulative seen=190)...
+  Batch 0: Total Loss = 3.4575 | 0.0 ms/batch
+  Batch 0: Total Loss = 4.5177 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.2922 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.3700 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.1633 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_9.pt
+Updated prototype memory: 190 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 65.05%
+
+==================================================
+SESSION 10
+==================================================
+Loading checkpoint from: /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_9.pt
+Training on session 10 (10 classes, cumulative seen=200)...
+  Batch 0: Total Loss = 1.3222 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.0334 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.6309 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.2037 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.2049 | 0.0 ms/batch
+Saved checkpoint to /home/aidslab/Desktop/Madhu_codes/FSCIL/FSCIL_working/new_experiments/exp1H_v5_unified/results_ttest/cub200/seed_100/session_10.pt
+Updated prototype memory: 200 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.0): 64.39%
+
+Validation Complete.
+
+============================================================
+--- FINAL EXPERIMENTAL RESULTS ---
+============================================================
+Backbone Variant : ViT-L/14
+Random Seed      : 100
+Base Accuracy    : 75.98%
+Final Accuracy   : 64.39%
+Performance Drop : 11.59%
+Mean Accuracy    : 69.41%
+Total Runtime    : 2185.1s
+
+Session Accuracies:
+  Session 0: 75.98%
+  Session 1: 74.98%
+  Session 2: 72.28%
+  Session 3: 71.35%
+  Session 4: 68.86%
+  Session 5: 68.53%
+  Session 6: 68.23%
+  Session 7: 67.01%
+  Session 8: 66.84%
+  Session 9: 65.05%
+  Session 10: 64.39%
+============================================================
+

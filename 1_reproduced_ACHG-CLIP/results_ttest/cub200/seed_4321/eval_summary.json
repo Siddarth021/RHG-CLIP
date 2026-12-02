@@ -1,0 +1,27 @@
+{
+  "dataset": "cub200",
+  "seed": 4321,
+  "optimizer": "lion",
+  "learning_rate": 0.000325,
+  "base_epochs": 3,
+  "incremental_epochs": 5,
+  "session_accuracies": [
+    76.75,
+    72.8,
+    71.28,
+    67.41,
+    67.78,
+    67.34,
+    65.13,
+    64.1,
+    62.31,
+    61.34,
+    61.72
+  ],
+  "base_accuracy": 76.75,
+  "final_accuracy": 61.72,
+  "mean_accuracy": 67.09,
+  "performance_drop": 15.03,
+  "total_time_minutes": 7.75,
+  "trainable_parameters": 430910
+}

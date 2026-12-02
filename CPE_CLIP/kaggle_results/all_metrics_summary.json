@@ -1,0 +1,58 @@
+{
+  "cifar100": {
+    "file": "temp_model_cifar100_Lg2_Dg12_TRMreplace_VRMaccumulate_run1.json",
+    "session_accuracies": {
+      "0": 87.7,
+      "1": 86.11,
+      "2": 85.39,
+      "3": 83.12,
+      "4": 82.85,
+      "5": 82.56,
+      "6": 82.27,
+      "7": 81.41,
+      "8": 80.32
+    },
+    "base_acc": 87.7,
+    "final_acc": 80.32,
+    "mean_acc": 83.53,
+    "performance_drop": 7.38
+  },
+  "cub200": {
+    "file": "temp_model_cub200_Lg2_Dg12_TRMreplace_VRMaccumulate_run1.json",
+    "session_accuracies": {
+      "0": 80.97,
+      "1": 77.89,
+      "2": 76.27,
+      "3": 71.62,
+      "4": 70.88,
+      "5": 70.16,
+      "6": 67.75,
+      "7": 66.79,
+      "8": 64.68,
+      "9": 64.32,
+      "10": 64.36
+    },
+    "base_acc": 80.97,
+    "final_acc": 64.36,
+    "mean_acc": 70.52,
+    "performance_drop": 16.61
+  },
+  "miniimagenet": {
+    "file": "temp_model_miniimagenet_Lg2_Dg12_TRMreplace_VRMaccumulate_run1.json",
+    "session_accuracies": {
+      "0": 89.97,
+      "1": 88.72,
+      "2": 86.93,
+      "3": 86.59,
+      "4": 86.09,
+      "5": 84.73,
+      "6": 83.03,
+      "7": 82.64,
+      "8": 81.7
+    },
+    "base_acc": 89.97,
+    "final_acc": 81.7,
+    "mean_acc": 85.6,
+    "performance_drop": 8.27
+  }
+}

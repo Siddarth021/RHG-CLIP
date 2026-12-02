@@ -1,0 +1,15 @@
+{
+  "id": "gundetisiddarth/comp-fscil-fast-run",
+  "title": "comp fscil fast run",
+  "code_file": "kaggle_run_comp_fscil_unified.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

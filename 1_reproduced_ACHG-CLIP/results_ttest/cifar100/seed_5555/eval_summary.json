@@ -1,0 +1,25 @@
+{
+  "dataset": "cifar100",
+  "seed": 5555,
+  "optimizer": "lion",
+  "learning_rate": 0.000325,
+  "base_epochs": 3,
+  "incremental_epochs": 5,
+  "session_accuracies": [
+    86.67,
+    84.8,
+    83.66,
+    81.52,
+    81.2,
+    80.8,
+    80.5,
+    79.78,
+    78.54
+  ],
+  "base_accuracy": 86.67,
+  "final_accuracy": 78.54,
+  "mean_accuracy": 81.94,
+  "performance_drop": 8.13,
+  "total_time_minutes": 22.42,
+  "trainable_parameters": 430910
+}

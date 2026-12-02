@@ -1,0 +1,25 @@
+{
+  "dataset": "miniimagenet",
+  "seed": 888,
+  "optimizer": "lion",
+  "learning_rate": 0.000325,
+  "base_epochs": 3,
+  "incremental_epochs": 5,
+  "session_accuracies": [
+    88.62,
+    87.0,
+    84.97,
+    84.43,
+    84.14,
+    83.41,
+    81.33,
+    80.94,
+    79.5
+  ],
+  "base_accuracy": 88.62,
+  "final_accuracy": 79.5,
+  "mean_accuracy": 83.81,
+  "performance_drop": 9.12,
+  "total_time_minutes": 22.98,
+  "trainable_parameters": 430910
+}

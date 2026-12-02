@@ -1,0 +1,1740 @@
+{
+  "cifar100": {
+    "dataset": "cifar100",
+    "paper_benchmark": {
+      "dataset_name": "CIFAR-100",
+      "num_sessions": 9,
+      "base_accuracy": 88.02,
+      "final_accuracy": 78.3,
+      "mean_accuracy": 82.3,
+      "performance_drop": 9.72,
+      "session_accuracies": [
+        88.02,
+        85.89,
+        84.69,
+        81.81,
+        81.23,
+        81.02,
+        80.34,
+        79.38,
+        78.3
+      ]
+    },
+    "improved_summary_stats": {
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 87.55,
+        "std": 0.42,
+        "sem": 0.133,
+        "ci_95": [
+          87.25,
+          87.85
+        ],
+        "min": 86.76,
+        "max": 87.99,
+        "paper_target": 82.3,
+        "ttest_paper": {
+          "t_statistic": 39.4717,
+          "p_value": 2.1382961685421124e-11,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 4.63,
+        "std": 0.95,
+        "sem": 0.3002,
+        "ci_95": [
+          3.95,
+          5.31
+        ],
+        "min": 3.14,
+        "max": 5.92,
+        "paper_target": 9.72,
+        "ttest_paper": {
+          "t_statistic": -16.9458,
+          "p_value": 3.8947208520879686e-08,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    },
+    "reproduced_summary_stats": {
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 81.81,
+        "std": 0.24,
+        "sem": 0.0761,
+        "ci_95": [
+          81.63,
+          81.98
+        ],
+        "min": 81.5,
+        "max": 82.38,
+        "paper_target": 82.3,
+        "ttest_paper": {
+          "t_statistic": -6.4783,
+          "p_value": 0.00011430096195435553,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 8.71,
+        "std": 0.65,
+        "sem": 0.2047,
+        "ci_95": [
+          8.25,
+          9.18
+        ],
+        "min": 7.84,
+        "max": 9.66,
+        "paper_target": 9.72,
+        "ttest_paper": {
+          "t_statistic": -4.9243,
+          "p_value": 0.0008197443859787915,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    },
+    "paired_seed_ttest": {
+      "t_statistic": 51.0126,
+      "p_value": 2.1460544642179446e-12,
+      "df": 9,
+      "mean_gain": 5.74,
+      "statistically_superior": true,
+      "n_matched": 10
+    },
+    "session_statistics_improved": [
+      {
+        "n": 10,
+        "mean": 89.98,
+        "std": 0.86,
+        "sem": 0.2732,
+        "ci_95": [
+          89.36,
+          90.6
+        ],
+        "min": 88.52,
+        "max": 91.27,
+        "paper_target": 88.02,
+        "ttest_paper": {
+          "t_statistic": 7.1658,
+          "p_value": 5.2751754993290587e-05,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 89.44,
+        "std": 0.85,
+        "sem": 0.2687,
+        "ci_95": [
+          88.84,
+          90.05
+        ],
+        "min": 87.65,
+        "max": 90.34,
+        "paper_target": 85.89,
+        "ttest_paper": {
+          "t_statistic": 13.2206,
+          "p_value": 3.3601502693180043e-07,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 88.75,
+        "std": 0.65,
+        "sem": 0.2041,
+        "ci_95": [
+          88.28,
+          89.21
+        ],
+        "min": 87.56,
+        "max": 89.61,
+        "paper_target": 84.69,
+        "ttest_paper": {
+          "t_statistic": 19.8705,
+          "p_value": 9.614725055942232e-09,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 88.11,
+        "std": 0.59,
+        "sem": 0.1872,
+        "ci_95": [
+          87.69,
+          88.54
+        ],
+        "min": 87.15,
+        "max": 89.05,
+        "paper_target": 81.81,
+        "ttest_paper": {
+          "t_statistic": 33.679,
+          "p_value": 8.84296915182349e-11,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 87.3,
+        "std": 0.44,
+        "sem": 0.1401,
+        "ci_95": [
+          86.99,
+          87.62
+        ],
+        "min": 86.56,
+        "max": 87.83,
+        "paper_target": 81.23,
+        "ttest_paper": {
+          "t_statistic": 43.368,
+          "p_value": 9.201593426290904e-12,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 86.72,
+        "std": 0.52,
+        "sem": 0.1641,
+        "ci_95": [
+          86.35,
+          87.1
+        ],
+        "min": 85.8,
+        "max": 87.38,
+        "paper_target": 81.02,
+        "ttest_paper": {
+          "t_statistic": 34.7604,
+          "p_value": 6.666899171572486e-11,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 86.36,
+        "std": 0.37,
+        "sem": 0.1157,
+        "ci_95": [
+          86.1,
+          86.62
+        ],
+        "min": 85.82,
+        "max": 86.89,
+        "paper_target": 80.34,
+        "ttest_paper": {
+          "t_statistic": 52.0288,
+          "p_value": 1.7979500286862743e-12,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 85.91,
+        "std": 0.32,
+        "sem": 0.1004,
+        "ci_95": [
+          85.69,
+          86.14
+        ],
+        "min": 85.45,
+        "max": 86.42,
+        "paper_target": 79.38,
+        "ttest_paper": {
+          "t_statistic": 65.1171,
+          "p_value": 2.398001715998338e-13,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 85.34,
+        "std": 0.31,
+        "sem": 0.0972,
+        "ci_95": [
+          85.13,
+          85.56
+        ],
+        "min": 84.8,
+        "max": 85.65,
+        "paper_target": 78.3,
+        "ttest_paper": {
+          "t_statistic": 72.4988,
+          "p_value": 9.138001074597518e-14,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      }
+    ],
+    "session_statistics_reproduced": [
+      {
+        "n": 10,
+        "mean": 86.84,
+        "std": 0.31,
+        "sem": 0.0967,
+        "ci_95": [
+          86.62,
+          87.06
+        ],
+        "min": 86.33,
+        "max": 87.2,
+        "paper_target": 88.02,
+        "ttest_paper": {
+          "t_statistic": -12.1772,
+          "p_value": 6.795191346205535e-07,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 85.12,
+        "std": 0.34,
+        "sem": 0.1068,
+        "ci_95": [
+          84.88,
+          85.36
+        ],
+        "min": 84.54,
+        "max": 85.55,
+        "paper_target": 85.89,
+        "ttest_paper": {
+          "t_statistic": -7.2103,
+          "p_value": 5.026879534737677e-05,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 83.93,
+        "std": 0.33,
+        "sem": 0.1036,
+        "ci_95": [
+          83.69,
+          84.16
+        ],
+        "min": 83.34,
+        "max": 84.47,
+        "paper_target": 84.69,
+        "ttest_paper": {
+          "t_statistic": -7.3489,
+          "p_value": 4.332394865807786e-05,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 81.42,
+        "std": 0.42,
+        "sem": 0.1324,
+        "ci_95": [
+          81.12,
+          81.72
+        ],
+        "min": 80.81,
+        "max": 82.43,
+        "paper_target": 81.81,
+        "ttest_paper": {
+          "t_statistic": -2.9451,
+          "p_value": 0.016349757187149715,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 80.72,
+        "std": 0.36,
+        "sem": 0.1152,
+        "ci_95": [
+          80.46,
+          80.98
+        ],
+        "min": 80.24,
+        "max": 81.36,
+        "paper_target": 81.23,
+        "ttest_paper": {
+          "t_statistic": -4.4453,
+          "p_value": 0.0016112150698670373,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 80.54,
+        "std": 0.31,
+        "sem": 0.0982,
+        "ci_95": [
+          80.31,
+          80.76
+        ],
+        "min": 80.11,
+        "max": 81.18,
+        "paper_target": 81.02,
+        "ttest_paper": {
+          "t_statistic": -4.9306,
+          "p_value": 0.0008127052717134405,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 80.26,
+        "std": 0.31,
+        "sem": 0.0977,
+        "ci_95": [
+          80.04,
+          80.48
+        ],
+        "min": 79.72,
+        "max": 80.79,
+        "paper_target": 80.34,
+        "ttest_paper": {
+          "t_statistic": -0.7878,
+          "p_value": 0.4510678953429803,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 79.31,
+        "std": 0.35,
+        "sem": 0.1117,
+        "ci_95": [
+          79.06,
+          79.56
+        ],
+        "min": 78.87,
+        "max": 79.94,
+        "paper_target": 79.38,
+        "ttest_paper": {
+          "t_statistic": -0.6087,
+          "p_value": 0.5577667128430205,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 78.13,
+        "std": 0.44,
+        "sem": 0.1396,
+        "ci_95": [
+          77.82,
+          78.45
+        ],
+        "min": 77.46,
+        "max": 78.8,
+        "paper_target": 78.3,
+        "ttest_paper": {
+          "t_statistic": -1.2105,
+          "p_value": 0.25692450668011735,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    ],
+    "trajectory_analysis": {
+      "mean_improved_trajectory": [
+        89.98,
+        89.44,
+        88.75,
+        88.11,
+        87.3,
+        86.72,
+        86.36,
+        85.91,
+        85.34
+      ],
+      "mean_reproduced_trajectory": [
+        86.84,
+        85.12,
+        83.93,
+        81.42,
+        80.72,
+        80.54,
+        80.26,
+        79.31,
+        78.13
+      ],
+      "paper_trajectory": [
+        88.02,
+        85.89,
+        84.69,
+        81.81,
+        81.23,
+        81.02,
+        80.34,
+        79.38,
+        78.3
+      ],
+      "reproduced_vs_paper_paired": {
+        "t_statistic": -3.9879,
+        "p_value": 0.004017010257563382,
+        "mean_diff": -0.49
+      },
+      "improved_vs_reproduced_paired": {
+        "t_statistic": 12.7813,
+        "p_value": 1.323812971574649e-06,
+        "mean_advantage": 5.74
+      },
+      "improved_vs_paper_paired": {
+        "t_statistic": 9.3689,
+        "p_value": 1.3779595650074183e-05,
+        "mean_advantage": 5.25
+      },
+      "pearson_reproduced_paper": {
+        "r": 0.9991,
+        "p_value": 7.370656330811626e-11,
+        "spearman_rho": 1.0,
+        "spearman_p": 0.0
+      },
+      "pearson_improved_paper": {
+        "r": 0.9739,
+        "p_value": 9.20641096459063e-06,
+        "spearman_rho": 1.0,
+        "spearman_p": 0.0
+      }
+    },
+    "tost_equivalence": {
+      "bound": 1.5,
+      "mean_diff": -0.49,
+      "t1": 13.2326,
+      "p1": 1.667098622482044e-07,
+      "t2": -26.1892,
+      "p2": 4.1646401247217423e-10,
+      "p_tost": 1.667098622482044e-07,
+      "is_equivalent": true
+    }
+  },
+  "miniimagenet": {
+    "dataset": "miniimagenet",
+    "paper_benchmark": {
+      "dataset_name": "miniImageNet",
+      "num_sessions": 9,
+      "base_accuracy": 90.28,
+      "final_accuracy": 81.86,
+      "mean_accuracy": 85.05,
+      "performance_drop": 8.42,
+      "session_accuracies": [
+        90.28,
+        88.77,
+        86.13,
+        85.05,
+        85.32,
+        83.25,
+        82.5,
+        82.33,
+        81.86
+      ]
+    },
+    "improved_summary_stats": {
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 91.42,
+        "std": 0.44,
+        "sem": 0.1398,
+        "ci_95": [
+          91.1,
+          91.74
+        ],
+        "min": 90.64,
+        "max": 92.05,
+        "paper_target": 85.05,
+        "ttest_paper": {
+          "t_statistic": 45.5724,
+          "p_value": 5.900263867988359e-12,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 4.76,
+        "std": 0.9,
+        "sem": 0.2832,
+        "ci_95": [
+          4.12,
+          5.4
+        ],
+        "min": 2.67,
+        "max": 5.51,
+        "paper_target": 8.42,
+        "ttest_paper": {
+          "t_statistic": -12.9147,
+          "p_value": 4.1086125058445786e-07,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    },
+    "reproduced_summary_stats": {
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 84.07,
+        "std": 0.29,
+        "sem": 0.0922,
+        "ci_95": [
+          83.87,
+          84.28
+        ],
+        "min": 83.6,
+        "max": 84.5,
+        "paper_target": 85.05,
+        "ttest_paper": {
+          "t_statistic": -10.5818,
+          "p_value": 2.2305677257918704e-06,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 9.11,
+        "std": 0.61,
+        "sem": 0.1927,
+        "ci_95": [
+          8.67,
+          9.55
+        ],
+        "min": 8.14,
+        "max": 10.1,
+        "paper_target": 8.42,
+        "ttest_paper": {
+          "t_statistic": 3.5804,
+          "p_value": 0.005927304809738142,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      }
+    },
+    "paired_seed_ttest": {
+      "t_statistic": 57.2572,
+      "p_value": 7.612525053490012e-13,
+      "df": 9,
+      "mean_gain": 7.35,
+      "statistically_superior": true,
+      "n_matched": 10
+    },
+    "session_statistics_improved": [
+      {
+        "n": 10,
+        "mean": 93.72,
+        "std": 0.43,
+        "sem": 0.1368,
+        "ci_95": [
+          93.42,
+          94.03
+        ],
+        "min": 93.15,
+        "max": 94.7,
+        "paper_target": 90.28,
+        "ttest_paper": {
+          "t_statistic": 25.18,
+          "p_value": 1.1812056053697107e-09,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 93.23,
+        "std": 0.46,
+        "sem": 0.1443,
+        "ci_95": [
+          92.9,
+          93.55
+        ],
+        "min": 92.38,
+        "max": 94.06,
+        "paper_target": 88.77,
+        "ttest_paper": {
+          "t_statistic": 30.8701,
+          "p_value": 1.924541248888109e-10,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 92.35,
+        "std": 0.56,
+        "sem": 0.1774,
+        "ci_95": [
+          91.94,
+          92.75
+        ],
+        "min": 91.6,
+        "max": 93.3,
+        "paper_target": 86.13,
+        "ttest_paper": {
+          "t_statistic": 35.0316,
+          "p_value": 6.219406323865371e-11,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 92.0,
+        "std": 0.7,
+        "sem": 0.2212,
+        "ci_95": [
+          91.5,
+          92.5
+        ],
+        "min": 91.21,
+        "max": 93.36,
+        "paper_target": 85.05,
+        "ttest_paper": {
+          "t_statistic": 31.4199,
+          "p_value": 1.6440229602476636e-10,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 91.51,
+        "std": 0.8,
+        "sem": 0.2534,
+        "ci_95": [
+          90.93,
+          92.08
+        ],
+        "min": 90.28,
+        "max": 93.15,
+        "paper_target": 85.32,
+        "ttest_paper": {
+          "t_statistic": 24.4154,
+          "p_value": 1.5533656948836977e-09,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 91.15,
+        "std": 0.79,
+        "sem": 0.2502,
+        "ci_95": [
+          90.58,
+          91.71
+        ],
+        "min": 89.88,
+        "max": 92.35,
+        "paper_target": 83.25,
+        "ttest_paper": {
+          "t_statistic": 31.5574,
+          "p_value": 1.581144066954129e-10,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 90.37,
+        "std": 0.84,
+        "sem": 0.2658,
+        "ci_95": [
+          89.77,
+          90.97
+        ],
+        "min": 88.63,
+        "max": 91.52,
+        "paper_target": 82.5,
+        "ttest_paper": {
+          "t_statistic": 29.6174,
+          "p_value": 2.7848825093358773e-10,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 89.51,
+        "std": 0.81,
+        "sem": 0.2557,
+        "ci_95": [
+          88.93,
+          90.09
+        ],
+        "min": 88.45,
+        "max": 90.54,
+        "paper_target": 82.33,
+        "ttest_paper": {
+          "t_statistic": 28.083,
+          "p_value": 4.47424605898099e-10,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 88.96,
+        "std": 0.84,
+        "sem": 0.2657,
+        "ci_95": [
+          88.36,
+          89.56
+        ],
+        "min": 87.91,
+        "max": 90.48,
+        "paper_target": 81.86,
+        "ttest_paper": {
+          "t_statistic": 26.7358,
+          "p_value": 6.930979517329763e-10,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      }
+    ],
+    "session_statistics_reproduced": [
+      {
+        "n": 10,
+        "mean": 89.08,
+        "std": 0.26,
+        "sem": 0.0809,
+        "ci_95": [
+          88.89,
+          89.26
+        ],
+        "min": 88.62,
+        "max": 89.48,
+        "paper_target": 90.28,
+        "ttest_paper": {
+          "t_statistic": -14.9023,
+          "p_value": 1.1939578384999447e-07,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 87.42,
+        "std": 0.29,
+        "sem": 0.0911,
+        "ci_95": [
+          87.22,
+          87.63
+        ],
+        "min": 87.0,
+        "max": 87.78,
+        "paper_target": 88.77,
+        "ttest_paper": {
+          "t_statistic": -14.7832,
+          "p_value": 1.280097156724122e-07,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 85.31,
+        "std": 0.41,
+        "sem": 0.1295,
+        "ci_95": [
+          85.02,
+          85.6
+        ],
+        "min": 84.6,
+        "max": 86.01,
+        "paper_target": 86.13,
+        "ttest_paper": {
+          "t_statistic": -6.3495,
+          "p_value": 0.00013295177607269913,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 84.68,
+        "std": 0.43,
+        "sem": 0.1366,
+        "ci_95": [
+          84.37,
+          84.99
+        ],
+        "min": 84.08,
+        "max": 85.49,
+        "paper_target": 85.05,
+        "ttest_paper": {
+          "t_statistic": -2.702,
+          "p_value": 0.0243132129843516,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 84.25,
+        "std": 0.38,
+        "sem": 0.1196,
+        "ci_95": [
+          83.98,
+          84.52
+        ],
+        "min": 83.49,
+        "max": 84.95,
+        "paper_target": 85.32,
+        "ttest_paper": {
+          "t_statistic": -8.9811,
+          "p_value": 8.686127068440174e-06,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 83.16,
+        "std": 0.34,
+        "sem": 0.1068,
+        "ci_95": [
+          82.92,
+          83.4
+        ],
+        "min": 82.47,
+        "max": 83.54,
+        "paper_target": 83.25,
+        "ttest_paper": {
+          "t_statistic": -0.824,
+          "p_value": 0.4312495171710244,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 81.5,
+        "std": 0.51,
+        "sem": 0.16,
+        "ci_95": [
+          81.14,
+          81.86
+        ],
+        "min": 80.71,
+        "max": 82.48,
+        "paper_target": 82.5,
+        "ttest_paper": {
+          "t_statistic": -6.2578,
+          "p_value": 0.0001482551868556966,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 81.3,
+        "std": 0.57,
+        "sem": 0.1812,
+        "ci_95": [
+          80.89,
+          81.71
+        ],
+        "min": 80.63,
+        "max": 82.35,
+        "paper_target": 82.33,
+        "ttest_paper": {
+          "t_statistic": -5.6776,
+          "p_value": 0.0003027959330604042,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 79.97,
+        "std": 0.57,
+        "sem": 0.1808,
+        "ci_95": [
+          79.56,
+          80.37
+        ],
+        "min": 79.38,
+        "max": 81.18,
+        "paper_target": 81.86,
+        "ttest_paper": {
+          "t_statistic": -10.4807,
+          "p_value": 2.417494878167626e-06,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    ],
+    "trajectory_analysis": {
+      "mean_improved_trajectory": [
+        93.72,
+        93.23,
+        92.35,
+        92.0,
+        91.51,
+        91.15,
+        90.37,
+        89.51,
+        88.96
+      ],
+      "mean_reproduced_trajectory": [
+        89.08,
+        87.42,
+        85.31,
+        84.68,
+        84.25,
+        83.16,
+        81.5,
+        81.3,
+        79.97
+      ],
+      "paper_trajectory": [
+        90.28,
+        88.77,
+        86.13,
+        85.05,
+        85.32,
+        83.25,
+        82.5,
+        82.33,
+        81.86
+      ],
+      "reproduced_vs_paper_paired": {
+        "t_statistic": -5.5771,
+        "p_value": 0.0005240485288395963,
+        "mean_diff": -0.98
+      },
+      "improved_vs_reproduced_paired": {
+        "t_statistic": 15.604,
+        "p_value": 2.8364538329467795e-07,
+        "mean_advantage": 7.35
+      },
+      "improved_vs_paper_paired": {
+        "t_statistic": 12.5985,
+        "p_value": 1.478307052229958e-06,
+        "mean_advantage": 6.37
+      },
+      "pearson_reproduced_paper": {
+        "r": 0.9841,
+        "p_value": 1.649931058284154e-06,
+        "spearman_rho": 0.9833,
+        "spearman_p": 1.936196303745927e-06
+      },
+      "pearson_improved_paper": {
+        "r": 0.9489,
+        "p_value": 9.431278630577463e-05,
+        "spearman_rho": 0.9833,
+        "spearman_p": 1.936196303745927e-06
+      }
+    },
+    "tost_equivalence": {
+      "bound": 1.5,
+      "mean_diff": -0.98,
+      "t1": 5.6812,
+      "p1": 0.00015070315888654484,
+      "t2": -26.8448,
+      "p2": 3.342347218562212e-10,
+      "p_tost": 0.00015070315888654484,
+      "is_equivalent": true
+    }
+  },
+  "cub200": {
+    "dataset": "cub200",
+    "paper_benchmark": {
+      "dataset_name": "CUB-200-2011",
+      "num_sessions": 11,
+      "base_accuracy": 80.8,
+      "final_accuracy": 63.13,
+      "mean_accuracy": 69.54,
+      "performance_drop": 17.67,
+      "session_accuracies": [
+        80.8,
+        76.58,
+        75.13,
+        70.14,
+        70.03,
+        68.96,
+        66.8,
+        66.22,
+        64.46,
+        62.7,
+        63.13
+      ]
+    },
+    "improved_summary_stats": {
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 71.56,
+        "std": 1.11,
+        "sem": 0.3521,
+        "ci_95": [
+          70.76,
+          72.35
+        ],
+        "min": 69.41,
+        "max": 73.34,
+        "paper_target": 69.54,
+        "ttest_paper": {
+          "t_statistic": 5.7257,
+          "p_value": 0.00028489187292105397,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 14.27,
+        "std": 1.73,
+        "sem": 0.546,
+        "ci_95": [
+          13.04,
+          15.51
+        ],
+        "min": 11.59,
+        "max": 17.23,
+        "paper_target": 17.67,
+        "ttest_paper": {
+          "t_statistic": -6.2249,
+          "p_value": 0.0001541980520444318,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    },
+    "reproduced_summary_stats": {
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 66.93,
+        "std": 0.46,
+        "sem": 0.1468,
+        "ci_95": [
+          66.6,
+          67.27
+        ],
+        "min": 66.0,
+        "max": 67.56,
+        "paper_target": 69.54,
+        "ttest_paper": {
+          "t_statistic": -17.7575,
+          "p_value": 2.5847489362658444e-08,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 16.09,
+        "std": 1.24,
+        "sem": 0.3919,
+        "ci_95": [
+          15.21,
+          16.98
+        ],
+        "min": 14.25,
+        "max": 17.91,
+        "paper_target": 17.67,
+        "ttest_paper": {
+          "t_statistic": -4.0244,
+          "p_value": 0.002998101649408352,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    },
+    "paired_seed_ttest": {
+      "t_statistic": 14.0244,
+      "p_value": 2.0201980130165768e-07,
+      "df": 9,
+      "mean_gain": 4.62,
+      "statistically_superior": true,
+      "n_matched": 10
+    },
+    "session_statistics_improved": [
+      {
+        "n": 10,
+        "mean": 79.46,
+        "std": 1.92,
+        "sem": 0.6073,
+        "ci_95": [
+          78.09,
+          80.84
+        ],
+        "min": 75.98,
+        "max": 82.35,
+        "paper_target": 80.8,
+        "ttest_paper": {
+          "t_statistic": -2.1999,
+          "p_value": 0.05535321031804188,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 77.56,
+        "std": 1.48,
+        "sem": 0.4676,
+        "ci_95": [
+          76.5,
+          78.61
+        ],
+        "min": 74.98,
+        "max": 80.18,
+        "paper_target": 76.58,
+        "ttest_paper": {
+          "t_statistic": 2.0874,
+          "p_value": 0.06646821283840045,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 75.31,
+        "std": 1.93,
+        "sem": 0.6103,
+        "ci_95": [
+          73.93,
+          76.69
+        ],
+        "min": 72.28,
+        "max": 78.51,
+        "paper_target": 75.13,
+        "ttest_paper": {
+          "t_statistic": 0.2966,
+          "p_value": 0.7735101702149351,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 73.66,
+        "std": 1.6,
+        "sem": 0.5066,
+        "ci_95": [
+          72.52,
+          74.81
+        ],
+        "min": 71.35,
+        "max": 76.73,
+        "paper_target": 70.14,
+        "ttest_paper": {
+          "t_statistic": 6.9516,
+          "p_value": 6.672798596156543e-05,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 71.9,
+        "std": 1.47,
+        "sem": 0.4659,
+        "ci_95": [
+          70.84,
+          72.95
+        ],
+        "min": 68.86,
+        "max": 73.82,
+        "paper_target": 70.03,
+        "ttest_paper": {
+          "t_statistic": 4.0055,
+          "p_value": 0.0030845357991284203,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 70.77,
+        "std": 1.44,
+        "sem": 0.4556,
+        "ci_95": [
+          69.74,
+          71.8
+        ],
+        "min": 68.53,
+        "max": 72.61,
+        "paper_target": 68.96,
+        "ttest_paper": {
+          "t_statistic": 3.9793,
+          "p_value": 0.003209166726573472,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 70.1,
+        "std": 1.29,
+        "sem": 0.4073,
+        "ci_95": [
+          69.18,
+          71.02
+        ],
+        "min": 68.19,
+        "max": 71.65,
+        "paper_target": 66.8,
+        "ttest_paper": {
+          "t_statistic": 8.1066,
+          "p_value": 1.9909962113574535e-05,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 68.93,
+        "std": 1.17,
+        "sem": 0.3697,
+        "ci_95": [
+          68.09,
+          69.76
+        ],
+        "min": 67.01,
+        "max": 70.66,
+        "paper_target": 66.22,
+        "ttest_paper": {
+          "t_statistic": 7.3223,
+          "p_value": 4.45716652084214e-05,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 67.78,
+        "std": 1.1,
+        "sem": 0.3473,
+        "ci_95": [
+          66.99,
+          68.56
+        ],
+        "min": 66.04,
+        "max": 69.49,
+        "paper_target": 64.46,
+        "ttest_paper": {
+          "t_statistic": 9.5527,
+          "p_value": 5.229983024215658e-06,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 66.45,
+        "std": 0.85,
+        "sem": 0.269,
+        "ci_95": [
+          65.84,
+          67.06
+        ],
+        "min": 65.05,
+        "max": 67.31,
+        "paper_target": 62.7,
+        "ttest_paper": {
+          "t_statistic": 13.9273,
+          "p_value": 2.1451552694439162e-07,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 65.19,
+        "std": 0.71,
+        "sem": 0.2257,
+        "ci_95": [
+          64.68,
+          65.7
+        ],
+        "min": 64.06,
+        "max": 66.17,
+        "paper_target": 63.13,
+        "ttest_paper": {
+          "t_statistic": 9.1401,
+          "p_value": 7.523308368997662e-06,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model significantly outperforms paper (p < 0.05)"
+        }
+      }
+    ],
+    "session_statistics_reproduced": [
+      {
+        "n": 10,
+        "mean": 77.07,
+        "std": 0.44,
+        "sem": 0.1389,
+        "ci_95": [
+          76.76,
+          77.38
+        ],
+        "min": 76.47,
+        "max": 77.72,
+        "paper_target": 80.8,
+        "ttest_paper": {
+          "t_statistic": -26.8538,
+          "p_value": 6.664779128359304e-10,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 73.31,
+        "std": 0.62,
+        "sem": 0.1946,
+        "ci_95": [
+          72.87,
+          73.76
+        ],
+        "min": 72.57,
+        "max": 74.29,
+        "paper_target": 76.58,
+        "ttest_paper": {
+          "t_statistic": -16.775,
+          "p_value": 4.255641134180261e-08,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 71.67,
+        "std": 0.47,
+        "sem": 0.1496,
+        "ci_95": [
+          71.33,
+          72.01
+        ],
+        "min": 71.11,
+        "max": 72.62,
+        "paper_target": 75.13,
+        "ttest_paper": {
+          "t_statistic": -23.1026,
+          "p_value": 2.5363777400977117e-09,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 67.46,
+        "std": 0.53,
+        "sem": 0.168,
+        "ci_95": [
+          67.08,
+          67.84
+        ],
+        "min": 66.44,
+        "max": 68.29,
+        "paper_target": 70.14,
+        "ttest_paper": {
+          "t_statistic": -15.9542,
+          "p_value": 6.595624725951449e-08,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 67.27,
+        "std": 0.65,
+        "sem": 0.2068,
+        "ci_95": [
+          66.8,
+          67.74
+        ],
+        "min": 66.11,
+        "max": 68.02,
+        "paper_target": 70.03,
+        "ttest_paper": {
+          "t_statistic": -13.3369,
+          "p_value": 3.1163742499686564e-07,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 66.92,
+        "std": 0.57,
+        "sem": 0.1813,
+        "ci_95": [
+          66.51,
+          67.33
+        ],
+        "min": 65.86,
+        "max": 67.59,
+        "paper_target": 68.96,
+        "ttest_paper": {
+          "t_statistic": -11.2672,
+          "p_value": 1.3145410955958057e-06,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 64.73,
+        "std": 0.58,
+        "sem": 0.1847,
+        "ci_95": [
+          64.31,
+          65.14
+        ],
+        "min": 63.96,
+        "max": 65.69,
+        "paper_target": 66.8,
+        "ttest_paper": {
+          "t_statistic": -11.2305,
+          "p_value": 1.3512878728586226e-06,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 63.88,
+        "std": 0.37,
+        "sem": 0.1156,
+        "ci_95": [
+          63.62,
+          64.15
+        ],
+        "min": 63.25,
+        "max": 64.55,
+        "paper_target": 66.22,
+        "ttest_paper": {
+          "t_statistic": -20.196,
+          "p_value": 8.330899817035553e-09,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 62.0,
+        "std": 0.73,
+        "sem": 0.23,
+        "ci_95": [
+          61.48,
+          62.52
+        ],
+        "min": 60.24,
+        "max": 62.68,
+        "paper_target": 64.46,
+        "ttest_paper": {
+          "t_statistic": -10.715,
+          "p_value": 2.00807205972616e-06,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 60.98,
+        "std": 0.82,
+        "sem": 0.259,
+        "ci_95": [
+          60.4,
+          61.57
+        ],
+        "min": 59.61,
+        "max": 61.81,
+        "paper_target": 62.7,
+        "ttest_paper": {
+          "t_statistic": -6.6378,
+          "p_value": 9.50538576921303e-05,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      },
+      {
+        "n": 10,
+        "mean": 60.98,
+        "std": 1.16,
+        "sem": 0.3666,
+        "ci_95": [
+          60.15,
+          61.81
+        ],
+        "min": 58.8,
+        "max": 62.22,
+        "paper_target": 63.13,
+        "ttest_paper": {
+          "t_statistic": -5.8709,
+          "p_value": 0.00023748545230008387,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    ],
+    "trajectory_analysis": {
+      "mean_improved_trajectory": [
+        79.46,
+        77.56,
+        75.31,
+        73.66,
+        71.9,
+        70.77,
+        70.1,
+        68.93,
+        67.78,
+        66.45,
+        65.19
+      ],
+      "mean_reproduced_trajectory": [
+        77.07,
+        73.31,
+        71.67,
+        67.46,
+        67.27,
+        66.92,
+        64.73,
+        63.89,
+        62.0,
+        60.98,
+        60.98
+      ],
+      "paper_trajectory": [
+        80.8,
+        76.58,
+        75.13,
+        70.14,
+        70.03,
+        68.96,
+        66.8,
+        66.22,
+        64.46,
+        62.7,
+        63.13
+      ],
+      "reproduced_vs_paper_paired": {
+        "t_statistic": -13.4433,
+        "p_value": 9.972309733062641e-08,
+        "mean_diff": -2.61
+      },
+      "improved_vs_reproduced_paired": {
+        "t_statistic": 13.916,
+        "p_value": 7.173232201006914e-08,
+        "mean_advantage": 4.62
+      },
+      "improved_vs_paper_paired": {
+        "t_statistic": 4.239,
+        "p_value": 0.0017190998193203535,
+        "mean_advantage": 2.01
+      },
+      "pearson_reproduced_paper": {
+        "r": 0.9989,
+        "p_value": 3.440886185431449e-13,
+        "spearman_rho": 0.9909,
+        "spearman_p": 3.762571807085397e-09
+      },
+      "pearson_improved_paper": {
+        "r": 0.9841,
+        "p_value": 4.6036527441801614e-08,
+        "spearman_rho": 0.9909,
+        "spearman_p": 3.762571807085397e-09
+      }
+    },
+    "tost_equivalence": {
+      "bound": 1.5,
+      "mean_diff": -2.61,
+      "t1": -7.5403,
+      "p1": 0.9999822994233164,
+      "t2": -27.9748,
+      "p2": 2.3154020557390085e-10,
+      "p_tost": 0.9999822994233164,
+      "is_equivalent": false
+    }
+  }
+}

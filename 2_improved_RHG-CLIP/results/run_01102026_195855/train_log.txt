@@ -1,0 +1,185 @@
+Starting miniImageNet run. Logs and checkpoints will be saved to results/run_01102026_195855
+Copied configs/data/mini_imagenet.yaml to run directory.
+Copied configs/training.yaml to run directory.
+Copied configs/model/clip_backbone.yaml to run directory.
+
+Initializing Data Manager with data_root=./datasets...
+Parallel multiprocessing: 8 workers, pin_memory=True, eval_batch_size=64
+Dataset availability: Verified.
+Base classes (Session 0): 60
+Incremental classes: 40
+Total sessions: 9
+Resolved 100 class names from WordNet IDs.
+  First 5: ['house finch', 'robin', 'triceratops', 'green mamba', 'scorpion']
+
+Loading HuggingFace CLIPProcessor for ViT-L/14 (openai/clip-vit-large-patch14)...
+Sample text prompts: ['a photo of a house finch', 'a photo of a robin', 'a photo of a triceratops']
+Selected CLIP Variant: ViT-L/14
+Building model...
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights: 100%|##########| 590/590 [00:00<00:00, 20564.93it/s]
+Total trainable parameters: 12,017,113
+RHG-CLIP Config: HAM-CR (margin=0.1, scale=100.0, label_smoothing=0.05), Riemannian HGN-EC=True
+Setting up TrainerConfig...
+Cosine Scheduler: 7500 total base steps, 375 warmup steps, restart period 7500
+Setting up Trainer...
+Setting up Patchifier...
+
+==================================================
+SESSION 0 (BASE TRAINING) - 3 epochs
+==================================================
+Loading pre-trained base checkpoint from ../exp1H_v3_unified/results/run_01102026_130035/best_checkpoint.pt
+Evaluating resumed base session accuracy...
+Base Session Resumed Accuracy: 95.90%
+
+Session 0 Training completed in 68.75 seconds.
+Extracted and anchored reference base representations for incremental distillation.
+Extracted 60 base visual prototypes (5 shots per class).
+Session 0 Accuracy (with Prototype Resonance gamma=0.6): 95.37%
+
+--- Starting Incremental Training & Evaluation ---
+
+==================================================
+SESSION 1
+==================================================
+Loading checkpoint from: results/run_01102026_195855/best_checkpoint.pt
+Training on session 1 (5 classes, cumulative seen=65)...
+  Batch 0: Total Loss = 5.2042 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.0185 | 0.0 ms/batch
+  Batch 0: Total Loss = 4.2840 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.5217 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.9883 | 0.0 ms/batch
+Saved checkpoint to results/run_01102026_195855/session_1.pt
+Updated prototype memory: 65 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.6): 93.86%
+
+==================================================
+SESSION 2
+==================================================
+Loading checkpoint from: results/run_01102026_195855/session_1.pt
+Training on session 2 (5 classes, cumulative seen=70)...
+  Batch 0: Total Loss = 1.9810 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.1891 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.3936 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.0950 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.7406 | 0.0 ms/batch
+Saved checkpoint to results/run_01102026_195855/session_2.pt
+Updated prototype memory: 70 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.6): 93.64%
+
+==================================================
+SESSION 3
+==================================================
+Loading checkpoint from: results/run_01102026_195855/session_2.pt
+Training on session 3 (5 classes, cumulative seen=75)...
+  Batch 0: Total Loss = 3.0678 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.4169 | 0.0 ms/batch
+  Batch 0: Total Loss = 4.2379 | 0.0 ms/batch
+  Batch 0: Total Loss = 4.0485 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.3701 | 0.0 ms/batch
+Saved checkpoint to results/run_01102026_195855/session_3.pt
+Updated prototype memory: 75 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.6): 93.48%
+
+==================================================
+SESSION 4
+==================================================
+Loading checkpoint from: results/run_01102026_195855/session_3.pt
+Training on session 4 (5 classes, cumulative seen=80)...
+  Batch 0: Total Loss = 4.4069 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.8817 | 0.0 ms/batch
+  Batch 0: Total Loss = 11.0798 | 0.0 ms/batch
+  Batch 0: Total Loss = 8.0043 | 0.0 ms/batch
+  Batch 0: Total Loss = 5.0515 | 0.0 ms/batch
+Saved checkpoint to results/run_01102026_195855/session_4.pt
+Updated prototype memory: 80 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.6): 91.99%
+
+==================================================
+SESSION 5
+==================================================
+Loading checkpoint from: results/run_01102026_195855/session_4.pt
+Training on session 5 (5 classes, cumulative seen=85)...
+  Batch 0: Total Loss = 3.6022 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.5658 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.0991 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.9188 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.5628 | 0.0 ms/batch
+Saved checkpoint to results/run_01102026_195855/session_5.pt
+Updated prototype memory: 85 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.6): 90.79%
+
+==================================================
+SESSION 6
+==================================================
+Loading checkpoint from: results/run_01102026_195855/session_5.pt
+Training on session 6 (5 classes, cumulative seen=90)...
+  Batch 0: Total Loss = 1.5370 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.3468 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.1814 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.2287 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.2263 | 0.0 ms/batch
+Saved checkpoint to results/run_01102026_195855/session_6.pt
+Updated prototype memory: 90 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.6): 90.47%
+
+==================================================
+SESSION 7
+==================================================
+Loading checkpoint from: results/run_01102026_195855/session_6.pt
+Training on session 7 (5 classes, cumulative seen=95)...
+  Batch 0: Total Loss = 2.0520 | 0.0 ms/batch
+  Batch 0: Total Loss = 3.7136 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.2952 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.7454 | 0.0 ms/batch
+  Batch 0: Total Loss = 2.6746 | 0.0 ms/batch
+Saved checkpoint to results/run_01102026_195855/session_7.pt
+Updated prototype memory: 95 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.6): 90.23%
+
+==================================================
+SESSION 8
+==================================================
+Loading checkpoint from: results/run_01102026_195855/session_7.pt
+Training on session 8 (5 classes, cumulative seen=100)...
+  Batch 0: Total Loss = 1.0829 | 0.0 ms/batch
+  Batch 0: Total Loss = 5.3048 | 0.0 ms/batch
+  Batch 0: Total Loss = 1.4277 | 0.0 ms/batch
+  Batch 0: Total Loss = 6.7873 | 0.0 ms/batch
+  Batch 0: Total Loss = 7.1967 | 0.0 ms/batch
+Saved checkpoint to results/run_01102026_195855/session_8.pt
+Updated prototype memory: 100 total classes cached.
+Evaluating cumulative classes...
+Cumulative accuracy (DM-GPR gamma=0.6): 89.47%
+
+Validation Complete.
+
+============================================================
+--- FINAL EXPERIMENTAL RESULTS ---
+============================================================
+Backbone Variant : ViT-L/14
+Random Seed      : 123
+Base Accuracy    : 95.37%
+Final Accuracy   : 89.47%
+Performance Drop : 5.90%
+Mean Accuracy    : 92.14%
+Total Runtime    : 1013.7s
+
+Session Accuracies:
+  Session 0: 95.37%
+  Session 1: 93.86%
+  Session 2: 93.64%
+  Session 3: 93.48%
+  Session 4: 91.99%
+  Session 5: 90.79%
+  Session 6: 90.47%
+  Session 7: 90.23%
+  Session 8: 89.47%
+============================================================
+

@@ -1,0 +1,30 @@
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+
+# Scratch generator scripts, previews, and intermediate exports
+scratch/
+architecture_vector.png
+
+# Backups
+*_backup*
+
+# LaTeX intermediate build files (keep .tex and compiled .pdf)
+*.aux
+*.nav
+*.out
+*.snm
+*.toc
+3_paper/*.log
+4_presentation/*.log
+
+# Incomplete downloads, crash logs & raw downloaded archives
+*.part
+*.crdownload
+Comp_FSCIL/cifar100_error.log
+Comp_FSCIL/local_training.log
+Comp_FSCIL/data/cifar-100-python/
+Comp_FSCIL/data/*.tar.gz

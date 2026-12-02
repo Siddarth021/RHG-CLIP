@@ -1,0 +1,25 @@
+{
+  "dataset": "miniimagenet",
+  "seed": 2023,
+  "optimizer": "lion",
+  "learning_rate": 0.000325,
+  "base_epochs": 3,
+  "incremental_epochs": 5,
+  "session_accuracies": [
+    88.97,
+    87.17,
+    84.6,
+    84.29,
+    84.14,
+    83.08,
+    81.31,
+    80.63,
+    79.43
+  ],
+  "base_accuracy": 88.97,
+  "final_accuracy": 79.43,
+  "mean_accuracy": 83.74,
+  "performance_drop": 9.54,
+  "total_time_minutes": 22.61,
+  "trainable_parameters": 430910
+}

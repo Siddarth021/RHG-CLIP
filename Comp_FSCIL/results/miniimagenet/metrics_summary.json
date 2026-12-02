@@ -1,0 +1,57 @@
+{
+  "dataset": "miniImageNet",
+  "status": "COMPLETED",
+  "total_epochs": 100,
+  "total_sessions": 9,
+  "backbone": {
+    "session_accuracies": {
+      "0": 80.92,
+      "1": 58.6,
+      "2": 53.11,
+      "3": 50.05,
+      "4": 47.86,
+      "5": 46.08,
+      "6": 43.82,
+      "7": 41.75,
+      "8": 38.89
+    },
+    "base_acc": 80.92,
+    "final_acc": 38.89,
+    "mean_acc": 51.23,
+    "performance_drop": 42.03
+  },
+  "in_domain": {
+    "session_accuracies": {
+      "0": 82.05,
+      "1": 76.62,
+      "2": 72.71,
+      "3": 69.45,
+      "4": 66.92,
+      "5": 63.75,
+      "6": 60.64,
+      "7": 58.31,
+      "8": 57.16
+    },
+    "base_acc": 82.05,
+    "final_acc": 57.16,
+    "mean_acc": 67.51,
+    "performance_drop": 24.89
+  },
+  "combined": {
+    "session_accuracies": {
+      "0": 82.07,
+      "1": 76.48,
+      "2": 72.57,
+      "3": 69.25,
+      "4": 66.67,
+      "5": 63.53,
+      "6": 60.4,
+      "7": 58.11,
+      "8": 56.94
+    },
+    "base_acc": 82.07,
+    "final_acc": 56.94,
+    "mean_acc": 67.34,
+    "performance_drop": 25.13
+  }
+}

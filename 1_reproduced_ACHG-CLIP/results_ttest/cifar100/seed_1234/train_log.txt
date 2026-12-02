@@ -1,0 +1,140 @@
+================================================================
+ ACHG-CLIP Official Paper Training: CIFAR100
+ Seed: 1234 | Optimizer: LION | LR: 0.000325
+ Base Epochs: 3 | Base Batch Size: 32
+ Incremental Epochs: 5 | Inc Batch Size: 4
+ ACGA Weight: 0.04 | Energy Weight: 0.04
+ Output Dir: results_ttest/cifar100/seed_1234
+================================================================
+Loading FSCIL benchmark dataset and splits...
+Total sessions: 9 (1 Base + 8 Incremental)
+Classes per session: [60, 5, 5, 5, 5, 5, 5, 5, 5]
+Instantiating ACHGCLIPOfficial model (ViT-B/16 + GIN + ACGA + HGN-EC)...
+Total trainable parameters: 430,910
+
+----------------------------------------------------------------
+ SESSION 0 (BASE)
+ New classes: 60 | Total seen classes: 60
+----------------------------------------------------------------
+  Epoch [1/3] Loss: 0.6248 (CE: 0.5791, ACGA: 1.1429, Energy: 0.0000)
+  Epoch [2/3] Loss: 0.4299 (CE: 0.3990, ACGA: 0.7732, Energy: 0.0000)
+  Epoch [3/3] Loss: 0.3870 (CE: 0.3578, ACGA: 0.7295, Energy: 0.0000)
+Session 0 training completed in 974.9s
+Evaluating across all 1 seen sessions...
+>> Session 0 Accuracy: 86.93%
+
+----------------------------------------------------------------
+ SESSION 1 (INCREMENTAL)
+ New classes: 5 | Total seen classes: 65
+----------------------------------------------------------------
+  Epoch [1/5] Loss: 0.8693 (CE: 0.8402, ACGA: 0.7258, Energy: 0.0000)
+  Epoch [2/5] Loss: 0.2702 (CE: 0.2411, ACGA: 0.7264, Energy: 0.0000)
+  Epoch [3/5] Loss: 0.2099 (CE: 0.1810, ACGA: 0.7244, Energy: 0.0000)
+  Epoch [4/5] Loss: 0.1725 (CE: 0.1436, ACGA: 0.7242, Energy: 0.0000)
+  Epoch [5/5] Loss: 0.1585 (CE: 0.1295, ACGA: 0.7255, Energy: 0.0000)
+Session 1 training completed in 3.0s
+Evaluating across all 2 seen sessions...
+>> Session 1 Accuracy: 85.54%
+
+----------------------------------------------------------------
+ SESSION 2 (INCREMENTAL)
+ New classes: 5 | Total seen classes: 70
+----------------------------------------------------------------
+  Epoch [1/5] Loss: 0.1878 (CE: 0.1588, ACGA: 0.7254, Energy: 0.0000)
+  Epoch [2/5] Loss: 0.1659 (CE: 0.1369, ACGA: 0.7258, Energy: 0.0000)
+  Epoch [3/5] Loss: 0.1094 (CE: 0.0804, ACGA: 0.7243, Energy: 0.0000)
+  Epoch [4/5] Loss: 0.0933 (CE: 0.0643, ACGA: 0.7253, Energy: 0.0000)
+  Epoch [5/5] Loss: 0.0833 (CE: 0.0544, ACGA: 0.7242, Energy: 0.0000)
+Session 2 training completed in 3.0s
+Evaluating across all 3 seen sessions...
+>> Session 2 Accuracy: 84.06%
+
+----------------------------------------------------------------
+ SESSION 3 (INCREMENTAL)
+ New classes: 5 | Total seen classes: 75
+----------------------------------------------------------------
+  Epoch [1/5] Loss: 0.0487 (CE: 0.0197, ACGA: 0.7260, Energy: 0.0000)
+  Epoch [2/5] Loss: 0.0354 (CE: 0.0065, ACGA: 0.7225, Energy: 0.0000)
+  Epoch [3/5] Loss: 0.0314 (CE: 0.0025, ACGA: 0.7241, Energy: 0.0000)
+  Epoch [4/5] Loss: 0.0308 (CE: 0.0019, ACGA: 0.7225, Energy: 0.0000)
+  Epoch [5/5] Loss: 0.0308 (CE: 0.0018, ACGA: 0.7242, Energy: 0.0000)
+Session 3 training completed in 3.1s
+Evaluating across all 4 seen sessions...
+>> Session 3 Accuracy: 81.28%
+
+----------------------------------------------------------------
+ SESSION 4 (INCREMENTAL)
+ New classes: 5 | Total seen classes: 80
+----------------------------------------------------------------
+  Epoch [1/5] Loss: 0.5369 (CE: 0.5080, ACGA: 0.7229, Energy: 0.0000)
+  Epoch [2/5] Loss: 0.2308 (CE: 0.2017, ACGA: 0.7285, Energy: 0.0000)
+  Epoch [3/5] Loss: 0.1710 (CE: 0.1417, ACGA: 0.7303, Energy: 0.0000)
+  Epoch [4/5] Loss: 0.1567 (CE: 0.1277, ACGA: 0.7264, Energy: 0.0000)
+  Epoch [5/5] Loss: 0.1496 (CE: 0.1204, ACGA: 0.7284, Energy: 0.0000)
+Session 4 training completed in 3.0s
+Evaluating across all 5 seen sessions...
+>> Session 4 Accuracy: 80.61%
+
+----------------------------------------------------------------
+ SESSION 5 (INCREMENTAL)
+ New classes: 5 | Total seen classes: 85
+----------------------------------------------------------------
+  Epoch [1/5] Loss: 0.0347 (CE: 0.0057, ACGA: 0.7271, Energy: 0.0000)
+  Epoch [2/5] Loss: 0.0331 (CE: 0.0041, ACGA: 0.7248, Energy: 0.0000)
+  Epoch [3/5] Loss: 0.0312 (CE: 0.0023, ACGA: 0.7238, Energy: 0.0000)
+  Epoch [4/5] Loss: 0.0303 (CE: 0.0014, ACGA: 0.7219, Energy: 0.0000)
+  Epoch [5/5] Loss: 0.0313 (CE: 0.0025, ACGA: 0.7211, Energy: 0.0000)
+Session 5 training completed in 3.1s
+Evaluating across all 6 seen sessions...
+>> Session 5 Accuracy: 80.36%
+
+----------------------------------------------------------------
+ SESSION 6 (INCREMENTAL)
+ New classes: 5 | Total seen classes: 90
+----------------------------------------------------------------
+  Epoch [1/5] Loss: 0.1043 (CE: 0.0754, ACGA: 0.7223, Energy: 0.0000)
+  Epoch [2/5] Loss: 0.0914 (CE: 0.0626, ACGA: 0.7208, Energy: 0.0000)
+  Epoch [3/5] Loss: 0.0732 (CE: 0.0445, ACGA: 0.7193, Energy: 0.0000)
+  Epoch [4/5] Loss: 0.0564 (CE: 0.0276, ACGA: 0.7195, Energy: 0.0000)
+  Epoch [5/5] Loss: 0.0529 (CE: 0.0241, ACGA: 0.7200, Energy: 0.0000)
+Session 6 training completed in 3.1s
+Evaluating across all 7 seen sessions...
+>> Session 6 Accuracy: 80.42%
+
+----------------------------------------------------------------
+ SESSION 7 (INCREMENTAL)
+ New classes: 5 | Total seen classes: 95
+----------------------------------------------------------------
+  Epoch [1/5] Loss: 0.0567 (CE: 0.0279, ACGA: 0.7195, Energy: 0.0000)
+  Epoch [2/5] Loss: 0.0438 (CE: 0.0148, ACGA: 0.7240, Energy: 0.0000)
+  Epoch [3/5] Loss: 0.0315 (CE: 0.0027, ACGA: 0.7203, Energy: 0.0000)
+  Epoch [4/5] Loss: 0.0300 (CE: 0.0012, ACGA: 0.7203, Energy: 0.0000)
+  Epoch [5/5] Loss: 0.0297 (CE: 0.0008, ACGA: 0.7218, Energy: 0.0000)
+Session 7 training completed in 3.1s
+Evaluating across all 8 seen sessions...
+>> Session 7 Accuracy: 78.99%
+
+----------------------------------------------------------------
+ SESSION 8 (INCREMENTAL)
+ New classes: 5 | Total seen classes: 100
+----------------------------------------------------------------
+  Epoch [1/5] Loss: 0.0292 (CE: 0.0004, ACGA: 0.7202, Energy: 0.0000)
+  Epoch [2/5] Loss: 0.0290 (CE: 0.0003, ACGA: 0.7177, Energy: 0.0000)
+  Epoch [3/5] Loss: 0.0291 (CE: 0.0003, ACGA: 0.7196, Energy: 0.0000)
+  Epoch [4/5] Loss: 0.0290 (CE: 0.0002, ACGA: 0.7193, Energy: 0.0000)
+  Epoch [5/5] Loss: 0.0289 (CE: 0.0002, ACGA: 0.7195, Energy: 0.0000)
+Session 8 training completed in 3.2s
+Evaluating across all 9 seen sessions...
+>> Session 8 Accuracy: 77.60%
+
+================================================================
+ FINAL EXPERIMENT SUMMARY
+================================================================
+Dataset: CIFAR100
+Session Accuracies: [86.93, 85.54, 84.06, 81.28, 80.61, 80.36, 80.42, 78.99, 77.6]
+Base Accuracy (Session 0): 86.93%
+Final Accuracy (Session 8): 77.60%
+Mean Accuracy: 81.76%
+Performance Drop (ΔPD): 9.33%
+Total Execution Time: 22.39 minutes
+================================================================

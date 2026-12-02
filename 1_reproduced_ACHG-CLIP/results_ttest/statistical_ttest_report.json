@@ -1,0 +1,2233 @@
+{
+  "cifar100": {
+    "dataset": "cifar100",
+    "seeds": [
+      42,
+      100,
+      2023,
+      2024,
+      777,
+      888,
+      999,
+      1234,
+      4321,
+      5555
+    ],
+    "paper_benchmark": {
+      "dataset_name": "CIFAR-100",
+      "num_sessions": 9,
+      "base_accuracy": 88.02,
+      "final_accuracy": 78.3,
+      "mean_accuracy": 82.3,
+      "performance_drop": 9.72,
+      "session_accuracies": [
+        88.02,
+        85.89,
+        84.69,
+        81.81,
+        81.23,
+        81.02,
+        80.34,
+        79.38,
+        78.3
+      ]
+    },
+    "improved_benchmark": {
+      "model_name": "RHG-CLIP (exp1H_v5_unified)",
+      "base_accuracy": 91.95,
+      "final_accuracy": 86.1,
+      "mean_accuracy": 89.21,
+      "performance_drop": 5.85,
+      "session_accuracies": [
+        91.95,
+        91.6,
+        90.69,
+        89.59,
+        89.51,
+        88.75,
+        88.04,
+        86.66,
+        86.1
+      ]
+    },
+    "summary_statistics": {
+      "base_accuracy": {
+        "n": 10,
+        "mean": 86.84,
+        "std": 0.31,
+        "sem": 0.0967,
+        "ci_95": [
+          86.62,
+          87.06
+        ],
+        "min": 86.33,
+        "max": 87.2,
+        "paper_target": 88.02,
+        "ttest_paper": {
+          "t_statistic": -12.1772,
+          "p_value": 6.795191346205535e-07,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 91.95,
+        "ttest_improved": {
+          "t_statistic": -52.837,
+          "p_value": 1.5657006806921738e-12,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "final_accuracy": {
+        "n": 10,
+        "mean": 78.13,
+        "std": 0.44,
+        "sem": 0.1396,
+        "ci_95": [
+          77.82,
+          78.45
+        ],
+        "min": 77.46,
+        "max": 78.8,
+        "paper_target": 78.3,
+        "ttest_paper": {
+          "t_statistic": -1.2105,
+          "p_value": 0.25692450668011735,
+          "df": 9,
+          "statistically_distinguishable": false,
+          "interpretation": "No statistically significant difference (faithful reproduction confirmed)"
+        },
+        "improved_target": 86.1,
+        "ttest_improved": {
+          "t_statistic": -57.0787,
+          "p_value": 7.828888174050707e-13,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 81.81,
+        "std": 0.24,
+        "sem": 0.0761,
+        "ci_95": [
+          81.63,
+          81.98
+        ],
+        "min": 81.5,
+        "max": 82.38,
+        "paper_target": 82.3,
+        "ttest_paper": {
+          "t_statistic": -6.4783,
+          "p_value": 0.00011430096195435553,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 89.21,
+        "ttest_improved": {
+          "t_statistic": -97.2798,
+          "p_value": 6.500971260014898e-15,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 8.71,
+        "std": 0.65,
+        "sem": 0.2047,
+        "ci_95": [
+          8.25,
+          9.18
+        ],
+        "min": 7.84,
+        "max": 9.66,
+        "paper_target": 9.72,
+        "ttest_paper": {
+          "t_statistic": -4.9243,
+          "p_value": 0.0008197443859787915,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 5.85,
+        "ttest_improved": {
+          "t_statistic": 13.9815,
+          "p_value": 2.0744096188468875e-07,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    },
+    "session_statistics": [
+      {
+        "session": 0,
+        "stats": {
+          "n": 10,
+          "mean": 86.84,
+          "std": 0.31,
+          "sem": 0.0967,
+          "ci_95": [
+            86.62,
+            87.06
+          ],
+          "min": 86.33,
+          "max": 87.2,
+          "paper_target": 88.02,
+          "ttest_paper": {
+            "t_statistic": -12.1772,
+            "p_value": 6.795191346205535e-07,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 91.95,
+          "ttest_improved": {
+            "t_statistic": -52.837,
+            "p_value": 1.5657006806921738e-12,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 1,
+        "stats": {
+          "n": 10,
+          "mean": 85.12,
+          "std": 0.34,
+          "sem": 0.1068,
+          "ci_95": [
+            84.88,
+            85.36
+          ],
+          "min": 84.54,
+          "max": 85.55,
+          "paper_target": 85.89,
+          "ttest_paper": {
+            "t_statistic": -7.2103,
+            "p_value": 5.026879534737677e-05,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 91.6,
+          "ttest_improved": {
+            "t_statistic": -60.6789,
+            "p_value": 4.520555408074274e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 2,
+        "stats": {
+          "n": 10,
+          "mean": 83.93,
+          "std": 0.33,
+          "sem": 0.1036,
+          "ci_95": [
+            83.69,
+            84.16
+          ],
+          "min": 83.34,
+          "max": 84.47,
+          "paper_target": 84.69,
+          "ttest_paper": {
+            "t_statistic": -7.3489,
+            "p_value": 4.332394865807786e-05,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 90.69,
+          "ttest_improved": {
+            "t_statistic": -65.2902,
+            "p_value": 2.3414730227597834e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 3,
+        "stats": {
+          "n": 10,
+          "mean": 81.42,
+          "std": 0.42,
+          "sem": 0.1324,
+          "ci_95": [
+            81.12,
+            81.72
+          ],
+          "min": 80.81,
+          "max": 82.43,
+          "paper_target": 81.81,
+          "ttest_paper": {
+            "t_statistic": -2.9451,
+            "p_value": 0.016349757187149715,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 89.59,
+          "ttest_improved": {
+            "t_statistic": -61.6968,
+            "p_value": 3.8932688123494004e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 4,
+        "stats": {
+          "n": 10,
+          "mean": 80.72,
+          "std": 0.36,
+          "sem": 0.1152,
+          "ci_95": [
+            80.46,
+            80.98
+          ],
+          "min": 80.24,
+          "max": 81.36,
+          "paper_target": 81.23,
+          "ttest_paper": {
+            "t_statistic": -4.4453,
+            "p_value": 0.0016112150698670373,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 89.51,
+          "ttest_improved": {
+            "t_statistic": -76.3333,
+            "p_value": 5.750456094748263e-14,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 5,
+        "stats": {
+          "n": 10,
+          "mean": 80.54,
+          "std": 0.31,
+          "sem": 0.0982,
+          "ci_95": [
+            80.31,
+            80.76
+          ],
+          "min": 80.11,
+          "max": 81.18,
+          "paper_target": 81.02,
+          "ttest_paper": {
+            "t_statistic": -4.9306,
+            "p_value": 0.0008127052717134405,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 88.75,
+          "ttest_improved": {
+            "t_statistic": -83.677,
+            "p_value": 2.5184415617147356e-14,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 6,
+        "stats": {
+          "n": 10,
+          "mean": 80.26,
+          "std": 0.31,
+          "sem": 0.0977,
+          "ci_95": [
+            80.04,
+            80.48
+          ],
+          "min": 79.72,
+          "max": 80.79,
+          "paper_target": 80.34,
+          "ttest_paper": {
+            "t_statistic": -0.7878,
+            "p_value": 0.4510678953429803,
+            "df": 9,
+            "statistically_distinguishable": false,
+            "interpretation": "No statistically significant difference (faithful reproduction confirmed)"
+          },
+          "improved_target": 88.04,
+          "ttest_improved": {
+            "t_statistic": -79.5668,
+            "p_value": 3.9605721221422706e-14,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 7,
+        "stats": {
+          "n": 10,
+          "mean": 79.31,
+          "std": 0.35,
+          "sem": 0.1117,
+          "ci_95": [
+            79.06,
+            79.56
+          ],
+          "min": 78.87,
+          "max": 79.94,
+          "paper_target": 79.38,
+          "ttest_paper": {
+            "t_statistic": -0.6087,
+            "p_value": 0.5577667128430205,
+            "df": 9,
+            "statistically_distinguishable": false,
+            "interpretation": "No statistically significant difference (faithful reproduction confirmed)"
+          },
+          "improved_target": 86.66,
+          "ttest_improved": {
+            "t_statistic": -65.7763,
+            "p_value": 2.190546770928307e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 8,
+        "stats": {
+          "n": 10,
+          "mean": 78.13,
+          "std": 0.44,
+          "sem": 0.1396,
+          "ci_95": [
+            77.82,
+            78.45
+          ],
+          "min": 77.46,
+          "max": 78.8,
+          "paper_target": 78.3,
+          "ttest_paper": {
+            "t_statistic": -1.2105,
+            "p_value": 0.25692450668011735,
+            "df": 9,
+            "statistically_distinguishable": false,
+            "interpretation": "No statistically significant difference (faithful reproduction confirmed)"
+          },
+          "improved_target": 86.1,
+          "ttest_improved": {
+            "t_statistic": -57.0787,
+            "p_value": 7.828888174050707e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      }
+    ],
+    "trajectory_paired_ttests": {
+      "paired_ttest_vs_paper": {
+        "t_statistic": -3.9879,
+        "p_value": 0.004017010257563382,
+        "df": 8,
+        "mean_difference": -0.49,
+        "conclusion": "Significant mean delta: -0.49%"
+      },
+      "paired_ttest_improved_vs_reproduced": {
+        "t_statistic": 19.6908,
+        "p_value": 4.6044249429530224e-08,
+        "df": 8,
+        "mean_advantage": 7.4,
+        "conclusion": "Improved model statistically strictly superior (p = 4.6044e-08 < 0.05)"
+      }
+    },
+    "individual_runs": [
+      {
+        "dataset": "cifar100",
+        "seed": 42,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          86.33,
+          85.0,
+          83.91,
+          81.49,
+          80.89,
+          80.6,
+          80.33,
+          79.47,
+          78.49
+        ],
+        "base_accuracy": 86.33,
+        "final_accuracy": 78.49,
+        "mean_accuracy": 81.84,
+        "performance_drop": 7.84,
+        "total_time_minutes": 22.26,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 100,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          86.7,
+          84.88,
+          84.07,
+          81.24,
+          80.38,
+          80.39,
+          80.18,
+          78.87,
+          77.8
+        ],
+        "base_accuracy": 86.7,
+        "final_accuracy": 77.8,
+        "mean_accuracy": 81.61,
+        "performance_drop": 8.9,
+        "total_time_minutes": 22.29,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 2023,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          87.12,
+          85.15,
+          83.96,
+          80.81,
+          80.38,
+          80.47,
+          80.03,
+          79.38,
+          78.12
+        ],
+        "base_accuracy": 87.12,
+        "final_accuracy": 78.12,
+        "mean_accuracy": 81.71,
+        "performance_drop": 9.0,
+        "total_time_minutes": 22.28,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 2024,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          86.93,
+          85.55,
+          84.47,
+          82.43,
+          81.36,
+          81.18,
+          80.79,
+          79.94,
+          78.8
+        ],
+        "base_accuracy": 86.93,
+        "final_accuracy": 78.8,
+        "mean_accuracy": 82.38,
+        "performance_drop": 8.13,
+        "total_time_minutes": 22.31,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 777,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          87.2,
+          85.51,
+          84.3,
+          81.16,
+          80.53,
+          80.19,
+          79.72,
+          78.94,
+          77.85
+        ],
+        "base_accuracy": 87.2,
+        "final_accuracy": 77.85,
+        "mean_accuracy": 81.71,
+        "performance_drop": 9.35,
+        "total_time_minutes": 22.32,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 888,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          86.4,
+          84.54,
+          83.34,
+          81.27,
+          80.24,
+          80.11,
+          80.06,
+          79.15,
+          78.41
+        ],
+        "base_accuracy": 86.4,
+        "final_accuracy": 78.41,
+        "mean_accuracy": 81.5,
+        "performance_drop": 7.99,
+        "total_time_minutes": 22.42,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 999,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          87.12,
+          85.14,
+          83.66,
+          81.41,
+          80.75,
+          80.59,
+          80.08,
+          79.21,
+          77.46
+        ],
+        "base_accuracy": 87.12,
+        "final_accuracy": 77.46,
+        "mean_accuracy": 81.71,
+        "performance_drop": 9.66,
+        "total_time_minutes": 22.35,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 1234,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          86.93,
+          85.54,
+          84.06,
+          81.28,
+          80.61,
+          80.36,
+          80.42,
+          78.99,
+          77.6
+        ],
+        "base_accuracy": 86.93,
+        "final_accuracy": 77.6,
+        "mean_accuracy": 81.76,
+        "performance_drop": 9.33,
+        "total_time_minutes": 22.39,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 4321,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          87.03,
+          85.09,
+          83.86,
+          81.59,
+          80.84,
+          80.67,
+          80.52,
+          79.39,
+          78.24
+        ],
+        "base_accuracy": 87.03,
+        "final_accuracy": 78.24,
+        "mean_accuracy": 81.91,
+        "performance_drop": 8.79,
+        "total_time_minutes": 22.32,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cifar100",
+        "seed": 5555,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          86.67,
+          84.8,
+          83.66,
+          81.52,
+          81.2,
+          80.8,
+          80.5,
+          79.78,
+          78.54
+        ],
+        "base_accuracy": 86.67,
+        "final_accuracy": 78.54,
+        "mean_accuracy": 81.94,
+        "performance_drop": 8.13,
+        "total_time_minutes": 22.42,
+        "trainable_parameters": 430910
+      }
+    ]
+  },
+  "miniimagenet": {
+    "dataset": "miniimagenet",
+    "seeds": [
+      42,
+      100,
+      2023,
+      2024,
+      777,
+      888,
+      999,
+      1234,
+      4321,
+      5555
+    ],
+    "paper_benchmark": {
+      "dataset_name": "miniImageNet",
+      "num_sessions": 9,
+      "base_accuracy": 90.28,
+      "final_accuracy": 81.86,
+      "mean_accuracy": 85.05,
+      "performance_drop": 8.42,
+      "session_accuracies": [
+        90.28,
+        88.77,
+        86.13,
+        85.05,
+        85.32,
+        83.25,
+        82.5,
+        82.33,
+        81.86
+      ]
+    },
+    "improved_benchmark": {
+      "model_name": "RHG-CLIP (exp1H_v5_unified)",
+      "base_accuracy": 95.37,
+      "final_accuracy": 89.47,
+      "mean_accuracy": 92.14,
+      "performance_drop": 5.9,
+      "session_accuracies": [
+        95.37,
+        93.86,
+        93.64,
+        93.48,
+        91.99,
+        90.79,
+        90.47,
+        90.23,
+        89.47
+      ]
+    },
+    "summary_statistics": {
+      "base_accuracy": {
+        "n": 10,
+        "mean": 89.08,
+        "std": 0.26,
+        "sem": 0.0809,
+        "ci_95": [
+          88.89,
+          89.26
+        ],
+        "min": 88.62,
+        "max": 89.48,
+        "paper_target": 90.28,
+        "ttest_paper": {
+          "t_statistic": -14.9023,
+          "p_value": 1.1939578384999447e-07,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 95.37,
+        "ttest_improved": {
+          "t_statistic": -77.8506,
+          "p_value": 4.81808683102795e-14,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "final_accuracy": {
+        "n": 10,
+        "mean": 79.97,
+        "std": 0.57,
+        "sem": 0.1808,
+        "ci_95": [
+          79.56,
+          80.37
+        ],
+        "min": 79.38,
+        "max": 81.18,
+        "paper_target": 81.86,
+        "ttest_paper": {
+          "t_statistic": -10.4807,
+          "p_value": 2.417494878167626e-06,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 89.47,
+        "ttest_improved": {
+          "t_statistic": -52.5695,
+          "p_value": 1.6386710296413428e-12,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 84.07,
+        "std": 0.29,
+        "sem": 0.0922,
+        "ci_95": [
+          83.87,
+          84.28
+        ],
+        "min": 83.6,
+        "max": 84.5,
+        "paper_target": 85.05,
+        "ttest_paper": {
+          "t_statistic": -10.5818,
+          "p_value": 2.2305677257918704e-06,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 92.14,
+        "ttest_improved": {
+          "t_statistic": -87.4515,
+          "p_value": 1.6938570589824168e-14,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 9.11,
+        "std": 0.61,
+        "sem": 0.1927,
+        "ci_95": [
+          8.67,
+          9.55
+        ],
+        "min": 8.14,
+        "max": 10.1,
+        "paper_target": 8.42,
+        "ttest_paper": {
+          "t_statistic": 3.5804,
+          "p_value": 0.005927304809738142,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 5.9,
+        "ttest_improved": {
+          "t_statistic": 16.6565,
+          "p_value": 4.5277504456599335e-08,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    },
+    "session_statistics": [
+      {
+        "session": 0,
+        "stats": {
+          "n": 10,
+          "mean": 89.08,
+          "std": 0.26,
+          "sem": 0.0809,
+          "ci_95": [
+            88.89,
+            89.26
+          ],
+          "min": 88.62,
+          "max": 89.48,
+          "paper_target": 90.28,
+          "ttest_paper": {
+            "t_statistic": -14.9023,
+            "p_value": 1.1939578384999447e-07,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 95.37,
+          "ttest_improved": {
+            "t_statistic": -77.8506,
+            "p_value": 4.81808683102795e-14,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 1,
+        "stats": {
+          "n": 10,
+          "mean": 87.42,
+          "std": 0.29,
+          "sem": 0.0911,
+          "ci_95": [
+            87.22,
+            87.63
+          ],
+          "min": 87.0,
+          "max": 87.78,
+          "paper_target": 88.77,
+          "ttest_paper": {
+            "t_statistic": -14.7832,
+            "p_value": 1.280097156724122e-07,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 93.86,
+          "ttest_improved": {
+            "t_statistic": -70.6453,
+            "p_value": 1.153237975731355e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 2,
+        "stats": {
+          "n": 10,
+          "mean": 85.31,
+          "std": 0.41,
+          "sem": 0.1295,
+          "ci_95": [
+            85.02,
+            85.6
+          ],
+          "min": 84.6,
+          "max": 86.01,
+          "paper_target": 86.13,
+          "ttest_paper": {
+            "t_statistic": -6.3495,
+            "p_value": 0.00013295177607269913,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 93.64,
+          "ttest_improved": {
+            "t_statistic": -64.3603,
+            "p_value": 2.6634996255781343e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 3,
+        "stats": {
+          "n": 10,
+          "mean": 84.68,
+          "std": 0.43,
+          "sem": 0.1366,
+          "ci_95": [
+            84.37,
+            84.99
+          ],
+          "min": 84.08,
+          "max": 85.49,
+          "paper_target": 85.05,
+          "ttest_paper": {
+            "t_statistic": -2.702,
+            "p_value": 0.0243132129843516,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 93.48,
+          "ttest_improved": {
+            "t_statistic": -64.431,
+            "p_value": 2.637342105859332e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 4,
+        "stats": {
+          "n": 10,
+          "mean": 84.25,
+          "std": 0.38,
+          "sem": 0.1196,
+          "ci_95": [
+            83.98,
+            84.52
+          ],
+          "min": 83.49,
+          "max": 84.95,
+          "paper_target": 85.32,
+          "ttest_paper": {
+            "t_statistic": -8.9811,
+            "p_value": 8.686127068440174e-06,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 91.99,
+          "ttest_improved": {
+            "t_statistic": -64.7576,
+            "p_value": 2.52026774295595e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 5,
+        "stats": {
+          "n": 10,
+          "mean": 83.16,
+          "std": 0.34,
+          "sem": 0.1068,
+          "ci_95": [
+            82.92,
+            83.4
+          ],
+          "min": 82.47,
+          "max": 83.54,
+          "paper_target": 83.25,
+          "ttest_paper": {
+            "t_statistic": -0.824,
+            "p_value": 0.4312495171710244,
+            "df": 9,
+            "statistically_distinguishable": false,
+            "interpretation": "No statistically significant difference (faithful reproduction confirmed)"
+          },
+          "improved_target": 90.79,
+          "ttest_improved": {
+            "t_statistic": -71.4233,
+            "p_value": 1.045156032851094e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 6,
+        "stats": {
+          "n": 10,
+          "mean": 81.5,
+          "std": 0.51,
+          "sem": 0.16,
+          "ci_95": [
+            81.14,
+            81.86
+          ],
+          "min": 80.71,
+          "max": 82.48,
+          "paper_target": 82.5,
+          "ttest_paper": {
+            "t_statistic": -6.2578,
+            "p_value": 0.0001482551868556966,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 90.47,
+          "ttest_improved": {
+            "t_statistic": -56.0823,
+            "p_value": 9.16989738868731e-13,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 7,
+        "stats": {
+          "n": 10,
+          "mean": 81.3,
+          "std": 0.57,
+          "sem": 0.1812,
+          "ci_95": [
+            80.89,
+            81.71
+          ],
+          "min": 80.63,
+          "max": 82.35,
+          "paper_target": 82.33,
+          "ttest_paper": {
+            "t_statistic": -5.6776,
+            "p_value": 0.0003027959330604042,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 90.23,
+          "ttest_improved": {
+            "t_statistic": -49.2664,
+            "p_value": 2.9331881549535365e-12,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 8,
+        "stats": {
+          "n": 10,
+          "mean": 79.97,
+          "std": 0.57,
+          "sem": 0.1808,
+          "ci_95": [
+            79.56,
+            80.37
+          ],
+          "min": 79.38,
+          "max": 81.18,
+          "paper_target": 81.86,
+          "ttest_paper": {
+            "t_statistic": -10.4807,
+            "p_value": 2.417494878167626e-06,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 89.47,
+          "ttest_improved": {
+            "t_statistic": -52.5695,
+            "p_value": 1.6386710296413428e-12,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      }
+    ],
+    "trajectory_paired_ttests": {
+      "paired_ttest_vs_paper": {
+        "t_statistic": -5.5771,
+        "p_value": 0.0005240485288395963,
+        "df": 8,
+        "mean_difference": -0.98,
+        "conclusion": "Significant mean delta: -0.98%"
+      },
+      "paired_ttest_improved_vs_reproduced": {
+        "t_statistic": 21.3105,
+        "p_value": 2.4726887987195983e-08,
+        "df": 8,
+        "mean_advantage": 8.07,
+        "conclusion": "Improved model statistically strictly superior (p = 2.4727e-08 < 0.05)"
+      }
+    },
+    "individual_runs": [
+      {
+        "dataset": "miniimagenet",
+        "seed": 42,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          89.32,
+          87.55,
+          85.33,
+          84.63,
+          84.39,
+          83.32,
+          82.48,
+          82.35,
+          81.18
+        ],
+        "base_accuracy": 89.32,
+        "final_accuracy": 81.18,
+        "mean_accuracy": 84.5,
+        "performance_drop": 8.14,
+        "total_time_minutes": 22.46,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 100,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          88.78,
+          87.58,
+          85.34,
+          84.37,
+          84.09,
+          83.25,
+          81.9,
+          81.95,
+          80.56
+        ],
+        "base_accuracy": 88.78,
+        "final_accuracy": 80.56,
+        "mean_accuracy": 84.2,
+        "performance_drop": 8.22,
+        "total_time_minutes": 22.64,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 2023,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          88.97,
+          87.17,
+          84.6,
+          84.29,
+          84.14,
+          83.08,
+          81.31,
+          80.63,
+          79.43
+        ],
+        "base_accuracy": 88.97,
+        "final_accuracy": 79.43,
+        "mean_accuracy": 83.74,
+        "performance_drop": 9.54,
+        "total_time_minutes": 22.61,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 2024,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          89.03,
+          87.46,
+          85.7,
+          85.13,
+          84.01,
+          82.99,
+          81.93,
+          81.47,
+          80.04
+        ],
+        "base_accuracy": 89.03,
+        "final_accuracy": 80.04,
+        "mean_accuracy": 84.2,
+        "performance_drop": 8.99,
+        "total_time_minutes": 22.58,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 777,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          89.2,
+          87.09,
+          85.13,
+          84.79,
+          84.47,
+          83.25,
+          81.64,
+          81.69,
+          80.15
+        ],
+        "base_accuracy": 89.2,
+        "final_accuracy": 80.15,
+        "mean_accuracy": 84.16,
+        "performance_drop": 9.05,
+        "total_time_minutes": 22.53,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 888,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          88.62,
+          87.0,
+          84.97,
+          84.43,
+          84.14,
+          83.41,
+          81.33,
+          80.94,
+          79.5
+        ],
+        "base_accuracy": 88.62,
+        "final_accuracy": 79.5,
+        "mean_accuracy": 83.81,
+        "performance_drop": 9.12,
+        "total_time_minutes": 22.98,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 999,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          89.25,
+          87.18,
+          85.01,
+          84.08,
+          83.49,
+          82.47,
+          80.71,
+          80.68,
+          79.49
+        ],
+        "base_accuracy": 89.25,
+        "final_accuracy": 79.49,
+        "mean_accuracy": 83.6,
+        "performance_drop": 9.76,
+        "total_time_minutes": 22.52,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 1234,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          89.12,
+          87.78,
+          86.01,
+          85.49,
+          84.95,
+          83.54,
+          81.29,
+          81.31,
+          79.99
+        ],
+        "base_accuracy": 89.12,
+        "final_accuracy": 79.99,
+        "mean_accuracy": 84.39,
+        "performance_drop": 9.13,
+        "total_time_minutes": 22.52,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 4321,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          88.98,
+          87.71,
+          85.66,
+          85.03,
+          84.44,
+          83.52,
+          81.38,
+          81.22,
+          79.93
+        ],
+        "base_accuracy": 88.98,
+        "final_accuracy": 79.93,
+        "mean_accuracy": 84.21,
+        "performance_drop": 9.05,
+        "total_time_minutes": 22.5,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "miniimagenet",
+        "seed": 5555,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          89.48,
+          87.71,
+          85.33,
+          84.57,
+          84.34,
+          82.79,
+          81.02,
+          80.77,
+          79.38
+        ],
+        "base_accuracy": 89.48,
+        "final_accuracy": 79.38,
+        "mean_accuracy": 83.93,
+        "performance_drop": 10.1,
+        "total_time_minutes": 22.5,
+        "trainable_parameters": 430910
+      }
+    ]
+  },
+  "cub200": {
+    "dataset": "cub200",
+    "seeds": [
+      42,
+      100,
+      2023,
+      2024,
+      777,
+      888,
+      999,
+      1234,
+      4321,
+      5555
+    ],
+    "paper_benchmark": {
+      "dataset_name": "CUB-200-2011",
+      "num_sessions": 11,
+      "base_accuracy": 80.8,
+      "final_accuracy": 63.13,
+      "mean_accuracy": 69.54,
+      "performance_drop": 17.67,
+      "session_accuracies": [
+        80.8,
+        76.58,
+        75.13,
+        70.14,
+        70.03,
+        68.96,
+        66.8,
+        66.22,
+        64.46,
+        62.7,
+        63.13
+      ]
+    },
+    "improved_benchmark": {
+      "model_name": "RHG-CLIP (exp1H_v5_unified)",
+      "base_accuracy": 78.8,
+      "final_accuracy": 66.41,
+      "mean_accuracy": 71.98,
+      "performance_drop": 12.39,
+      "session_accuracies": [
+        78.8,
+        76.15,
+        73.58,
+        73.66,
+        73.39,
+        71.99,
+        71.01,
+        69.81,
+        69.16,
+        67.82,
+        66.41
+      ]
+    },
+    "summary_statistics": {
+      "base_accuracy": {
+        "n": 10,
+        "mean": 77.07,
+        "std": 0.44,
+        "sem": 0.1389,
+        "ci_95": [
+          76.76,
+          77.38
+        ],
+        "min": 76.47,
+        "max": 77.72,
+        "paper_target": 80.8,
+        "ttest_paper": {
+          "t_statistic": -26.8538,
+          "p_value": 6.664779128359304e-10,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 78.8,
+        "ttest_improved": {
+          "t_statistic": -12.455,
+          "p_value": 5.604683653579076e-07,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "final_accuracy": {
+        "n": 10,
+        "mean": 60.98,
+        "std": 1.16,
+        "sem": 0.3666,
+        "ci_95": [
+          60.15,
+          61.81
+        ],
+        "min": 58.8,
+        "max": 62.22,
+        "paper_target": 63.13,
+        "ttest_paper": {
+          "t_statistic": -5.8709,
+          "p_value": 0.00023748545230008387,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 66.41,
+        "ttest_improved": {
+          "t_statistic": -14.8192,
+          "p_value": 1.2533229138299314e-07,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "mean_accuracy": {
+        "n": 10,
+        "mean": 66.93,
+        "std": 0.46,
+        "sem": 0.1468,
+        "ci_95": [
+          66.6,
+          67.27
+        ],
+        "min": 66.0,
+        "max": 67.56,
+        "paper_target": 69.54,
+        "ttest_paper": {
+          "t_statistic": -17.7575,
+          "p_value": 2.5847489362658444e-08,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 71.98,
+        "ttest_improved": {
+          "t_statistic": -34.3776,
+          "p_value": 7.360659774283967e-11,
+          "df": 9,
+          "statistically_superior": true,
+          "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+        }
+      },
+      "performance_drop": {
+        "n": 10,
+        "mean": 16.09,
+        "std": 1.24,
+        "sem": 0.3919,
+        "ci_95": [
+          15.21,
+          16.98
+        ],
+        "min": 14.25,
+        "max": 17.91,
+        "paper_target": 17.67,
+        "ttest_paper": {
+          "t_statistic": -4.0244,
+          "p_value": 0.002998101649408352,
+          "df": 9,
+          "statistically_distinguishable": true,
+          "interpretation": "Significantly different from paper"
+        },
+        "improved_target": 12.39,
+        "ttest_improved": {
+          "t_statistic": 9.4498,
+          "p_value": 5.719246660776168e-06,
+          "df": 9,
+          "statistically_superior": false,
+          "interpretation": "Statistically comparable"
+        }
+      }
+    },
+    "session_statistics": [
+      {
+        "session": 0,
+        "stats": {
+          "n": 10,
+          "mean": 77.07,
+          "std": 0.44,
+          "sem": 0.1389,
+          "ci_95": [
+            76.76,
+            77.38
+          ],
+          "min": 76.47,
+          "max": 77.72,
+          "paper_target": 80.8,
+          "ttest_paper": {
+            "t_statistic": -26.8538,
+            "p_value": 6.664779128359304e-10,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 78.8,
+          "ttest_improved": {
+            "t_statistic": -12.455,
+            "p_value": 5.604683653579076e-07,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 1,
+        "stats": {
+          "n": 10,
+          "mean": 73.31,
+          "std": 0.62,
+          "sem": 0.1946,
+          "ci_95": [
+            72.87,
+            73.76
+          ],
+          "min": 72.57,
+          "max": 74.29,
+          "paper_target": 76.58,
+          "ttest_paper": {
+            "t_statistic": -16.775,
+            "p_value": 4.255641134180261e-08,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 76.15,
+          "ttest_improved": {
+            "t_statistic": -14.5657,
+            "p_value": 1.4556180569694932e-07,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 2,
+        "stats": {
+          "n": 10,
+          "mean": 71.67,
+          "std": 0.47,
+          "sem": 0.1496,
+          "ci_95": [
+            71.33,
+            72.01
+          ],
+          "min": 71.11,
+          "max": 72.62,
+          "paper_target": 75.13,
+          "ttest_paper": {
+            "t_statistic": -23.1026,
+            "p_value": 2.5363777400977117e-09,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 73.58,
+          "ttest_improved": {
+            "t_statistic": -12.7442,
+            "p_value": 4.6047672012694474e-07,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 3,
+        "stats": {
+          "n": 10,
+          "mean": 67.46,
+          "std": 0.53,
+          "sem": 0.168,
+          "ci_95": [
+            67.08,
+            67.84
+          ],
+          "min": 66.44,
+          "max": 68.29,
+          "paper_target": 70.14,
+          "ttest_paper": {
+            "t_statistic": -15.9542,
+            "p_value": 6.595624725951449e-08,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 73.66,
+          "ttest_improved": {
+            "t_statistic": -36.9011,
+            "p_value": 3.9067637261849684e-11,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 4,
+        "stats": {
+          "n": 10,
+          "mean": 67.27,
+          "std": 0.65,
+          "sem": 0.2068,
+          "ci_95": [
+            66.8,
+            67.74
+          ],
+          "min": 66.11,
+          "max": 68.02,
+          "paper_target": 70.03,
+          "ttest_paper": {
+            "t_statistic": -13.3369,
+            "p_value": 3.1163742499686564e-07,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 73.39,
+          "ttest_improved": {
+            "t_statistic": -29.5849,
+            "p_value": 2.812298226177046e-10,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 5,
+        "stats": {
+          "n": 10,
+          "mean": 66.92,
+          "std": 0.57,
+          "sem": 0.1813,
+          "ci_95": [
+            66.51,
+            67.33
+          ],
+          "min": 65.86,
+          "max": 67.59,
+          "paper_target": 68.96,
+          "ttest_paper": {
+            "t_statistic": -11.2672,
+            "p_value": 1.3145410955958057e-06,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 71.99,
+          "ttest_improved": {
+            "t_statistic": -27.9778,
+            "p_value": 4.6263861606413063e-10,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 6,
+        "stats": {
+          "n": 10,
+          "mean": 64.73,
+          "std": 0.58,
+          "sem": 0.1847,
+          "ci_95": [
+            64.31,
+            65.14
+          ],
+          "min": 63.96,
+          "max": 65.69,
+          "paper_target": 66.8,
+          "ttest_paper": {
+            "t_statistic": -11.2305,
+            "p_value": 1.3512878728586226e-06,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 71.01,
+          "ttest_improved": {
+            "t_statistic": -34.0273,
+            "p_value": 8.06608615523626e-11,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 7,
+        "stats": {
+          "n": 10,
+          "mean": 63.88,
+          "std": 0.37,
+          "sem": 0.1156,
+          "ci_95": [
+            63.62,
+            64.15
+          ],
+          "min": 63.25,
+          "max": 64.55,
+          "paper_target": 66.22,
+          "ttest_paper": {
+            "t_statistic": -20.196,
+            "p_value": 8.330899817035553e-09,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 69.81,
+          "ttest_improved": {
+            "t_statistic": -51.2469,
+            "p_value": 2.059598881199347e-12,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 8,
+        "stats": {
+          "n": 10,
+          "mean": 62.0,
+          "std": 0.73,
+          "sem": 0.23,
+          "ci_95": [
+            61.48,
+            62.52
+          ],
+          "min": 60.24,
+          "max": 62.68,
+          "paper_target": 64.46,
+          "ttest_paper": {
+            "t_statistic": -10.715,
+            "p_value": 2.00807205972616e-06,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 69.16,
+          "ttest_improved": {
+            "t_statistic": -31.1536,
+            "p_value": 1.7737737967858708e-10,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 9,
+        "stats": {
+          "n": 10,
+          "mean": 60.98,
+          "std": 0.82,
+          "sem": 0.259,
+          "ci_95": [
+            60.4,
+            61.57
+          ],
+          "min": 59.61,
+          "max": 61.81,
+          "paper_target": 62.7,
+          "ttest_paper": {
+            "t_statistic": -6.6378,
+            "p_value": 9.50538576921303e-05,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 67.82,
+          "ttest_improved": {
+            "t_statistic": -26.4085,
+            "p_value": 7.733907539119757e-10,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      },
+      {
+        "session": 10,
+        "stats": {
+          "n": 10,
+          "mean": 60.98,
+          "std": 1.16,
+          "sem": 0.3666,
+          "ci_95": [
+            60.15,
+            61.81
+          ],
+          "min": 58.8,
+          "max": 62.22,
+          "paper_target": 63.13,
+          "ttest_paper": {
+            "t_statistic": -5.8709,
+            "p_value": 0.00023748545230008387,
+            "df": 9,
+            "statistically_distinguishable": true,
+            "interpretation": "Significantly different from paper"
+          },
+          "improved_target": 66.41,
+          "ttest_improved": {
+            "t_statistic": -14.8192,
+            "p_value": 1.2533229138299314e-07,
+            "df": 9,
+            "statistically_superior": true,
+            "interpretation": "Improved model is statistically significantly superior (p < 0.05)"
+          }
+        }
+      }
+    ],
+    "trajectory_paired_ttests": {
+      "paired_ttest_vs_paper": {
+        "t_statistic": -13.4433,
+        "p_value": 9.972309733062641e-08,
+        "df": 10,
+        "mean_difference": -2.61,
+        "conclusion": "Significant mean delta: -2.61%"
+      },
+      "paired_ttest_improved_vs_reproduced": {
+        "t_statistic": 8.5433,
+        "p_value": 6.592686714908209e-06,
+        "df": 10,
+        "mean_advantage": 5.05,
+        "conclusion": "Improved model statistically strictly superior (p = 6.5927e-06 < 0.05)"
+      }
+    },
+    "individual_runs": [
+      {
+        "dataset": "cub200",
+        "seed": 42,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          77.65,
+          74.29,
+          72.33,
+          67.81,
+          67.65,
+          66.76,
+          65.13,
+          63.94,
+          62.16,
+          60.94,
+          61.11
+        ],
+        "base_accuracy": 77.65,
+        "final_accuracy": 61.11,
+        "mean_accuracy": 67.25,
+        "performance_drop": 16.54,
+        "total_time_minutes": 7.61,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 100,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          76.71,
+          72.83,
+          71.28,
+          66.98,
+          66.36,
+          65.86,
+          64.07,
+          63.25,
+          60.24,
+          59.61,
+          58.8
+        ],
+        "base_accuracy": 76.71,
+        "final_accuracy": 58.8,
+        "mean_accuracy": 66.0,
+        "performance_drop": 17.91,
+        "total_time_minutes": 7.73,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 2023,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          76.99,
+          72.57,
+          71.11,
+          66.44,
+          66.11,
+          66.0,
+          63.96,
+          63.63,
+          61.41,
+          61.69,
+          61.51
+        ],
+        "base_accuracy": 76.99,
+        "final_accuracy": 61.51,
+        "mean_accuracy": 66.49,
+        "performance_drop": 15.48,
+        "total_time_minutes": 7.73,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 2024,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          77.72,
+          73.78,
+          71.55,
+          67.19,
+          67.01,
+          67.29,
+          63.98,
+          63.63,
+          61.91,
+          60.39,
+          60.58
+        ],
+        "base_accuracy": 77.72,
+        "final_accuracy": 60.58,
+        "mean_accuracy": 66.82,
+        "performance_drop": 17.14,
+        "total_time_minutes": 7.75,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 777,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          76.82,
+          73.18,
+          71.57,
+          67.25,
+          67.01,
+          67.06,
+          64.72,
+          64.16,
+          62.66,
+          60.79,
+          60.08
+        ],
+        "base_accuracy": 76.82,
+        "final_accuracy": 60.08,
+        "mean_accuracy": 66.84,
+        "performance_drop": 16.74,
+        "total_time_minutes": 7.73,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 888,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          76.47,
+          72.67,
+          71.78,
+          68.0,
+          68.02,
+          67.59,
+          65.69,
+          64.55,
+          62.68,
+          61.74,
+          62.22
+        ],
+        "base_accuracy": 76.47,
+        "final_accuracy": 62.22,
+        "mean_accuracy": 67.4,
+        "performance_drop": 14.25,
+        "total_time_minutes": 7.73,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 999,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          77.16,
+          73.21,
+          71.69,
+          67.57,
+          67.6,
+          66.94,
+          64.52,
+          63.61,
+          61.87,
+          59.81,
+          59.67
+        ],
+        "base_accuracy": 77.16,
+        "final_accuracy": 59.67,
+        "mean_accuracy": 66.7,
+        "performance_drop": 17.5,
+        "total_time_minutes": 7.73,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 1234,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          77.58,
+          74.04,
+          72.62,
+          68.29,
+          67.95,
+          67.34,
+          65.11,
+          64.04,
+          62.43,
+          61.69,
+          62.08
+        ],
+        "base_accuracy": 77.58,
+        "final_accuracy": 62.08,
+        "mean_accuracy": 67.56,
+        "performance_drop": 15.5,
+        "total_time_minutes": 7.74,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 4321,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          76.75,
+          72.8,
+          71.28,
+          67.41,
+          67.78,
+          67.34,
+          65.13,
+          64.1,
+          62.31,
+          61.34,
+          61.72
+        ],
+        "base_accuracy": 76.75,
+        "final_accuracy": 61.72,
+        "mean_accuracy": 67.09,
+        "performance_drop": 15.03,
+        "total_time_minutes": 7.75,
+        "trainable_parameters": 430910
+      },
+      {
+        "dataset": "cub200",
+        "seed": 5555,
+        "optimizer": "lion",
+        "learning_rate": 0.000325,
+        "base_epochs": 3,
+        "incremental_epochs": 5,
+        "session_accuracies": [
+          76.85,
+          73.78,
+          71.52,
+          67.65,
+          67.23,
+          66.99,
+          64.95,
+          63.94,
+          62.29,
+          61.81,
+          62.01
+        ],
+        "base_accuracy": 76.85,
+        "final_accuracy": 62.01,
+        "mean_accuracy": 67.18,
+        "performance_drop": 14.84,
+        "total_time_minutes": 7.75,
+        "trainable_parameters": 430910
+      }
+    ]
+  }
+}

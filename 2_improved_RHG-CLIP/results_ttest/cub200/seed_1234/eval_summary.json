@@ -1,0 +1,172 @@
+{
+    "Base accuracy (A_base)": 0.7828767123287671,
+    "Accuracy after every incremental session": {
+        "0": 0.7828767123287671,
+        "1": 0.7640834111422347,
+        "2": 0.7484330484330485,
+        "3": 0.7336485421591804,
+        "4": 0.7157843376433276,
+        "5": 0.7192902638762512,
+        "6": 0.716506922257721,
+        "7": 0.7004008016032064,
+        "8": 0.6948960302457466,
+        "9": 0.6731148128246462,
+        "10": 0.6503234593122234
+    },
+    "A_last": 0.6503234593122234,
+    "Mean accuracy": 0.7181234856205776,
+    "Performance Drop (PD)": 0.13255325301654375,
+    "Runtime": 2193.5838923454285,
+    "Exact configuration used": {
+        "Data Config": {
+            "dataset_name": {
+                "value": "CUB-200-2011",
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A bullet 3."
+            },
+            "total_images": {
+                "value": 11788,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A: 'This dataset comprises a total of 11,788 RGB images with a resolution of 224x224 pixels, covering 200 distinct bird species.'"
+            },
+            "image_size": {
+                "value": 224,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A (same sentence)."
+            },
+            "image_channels": {
+                "value": 3,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A: 'RGB'."
+            },
+            "total_classes": {
+                "value": 200,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A."
+            },
+            "base_classes": {
+                "value": 100,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A: 'Here, 100 classes serve as the base'."
+            },
+            "incremental_classes_total": {
+                "value": 100,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A: 'and the other 100 are used for incremental learning.'"
+            },
+            "num_incremental_sessions": {
+                "value": 10,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A: 'They are divided into 10 sessions'."
+            },
+            "classes_per_incremental_session": {
+                "value": 10,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A: 'each introducing 10 new classes with 5 samples each' (10-way)."
+            },
+            "shots_per_class": {
+                "value": 5,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A (same sentence, 5-shot)."
+            },
+            "base_batch_size": {
+                "value": 4,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: applies identically to all three datasets per reproduction_protocol.md Section 2."
+            },
+            "base_epochs": {
+                "value": 3,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: applies identically to all three datasets per reproduction_protocol.md Section 2."
+            },
+            "incremental_batch_size": {
+                "value": 4,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: applies identically to all three datasets per reproduction_protocol.md Section 3."
+            },
+            "incremental_epochs": {
+                "value": 5,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: applies identically to all three datasets per reproduction_protocol.md Section 3."
+            },
+            "class_split_source": {
+                "value": "deterministic_pseudo_random",
+                "provenance": "IMPLEMENTATION_CHOICE",
+                "source": "Functional Baseline: No explicit standard split was found, CEC splits are commonly used, but without author confirmation we generate a pseudo-random permutation from seed."
+            },
+            "preprocessing_normalization": {
+                "value": "mean=[0.481, 0.457, 0.408], std=[0.268, 0.261, 0.275], resize=224",
+                "provenance": "IMPLEMENTATION_CHOICE",
+                "source": "Standard CLIP expectation (model is frozen so it requires proper normalization and seq length)."
+            },
+            "test_set_composition": {
+                "value": "cumulative_all_classes_seen_so_far",
+                "provenance": "PAPER_FACT",
+                "source": "Section V.A/Table III: per-session accuracy columns evaluate over all classes seen so far, per Section III.A's problem formalization."
+            },
+            "ablation_study_scope": {
+                "value": "cub200_only_11_sessions",
+                "provenance": "PAPER_FACT",
+                "source": "reproduction_protocol.md Section 7: 'Ablation study (Table V) uses the same cumulative per-session evaluation procedure, on CUB200 only, across all 11 sessions.'"
+            },
+            "seed": 1234
+        },
+        "Train Config": {
+            "optimizer": {
+                "value": "Lion",
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'For optimization, we employed the Lion optimizer [59]...'"
+            },
+            "learning_rate": {
+                "value": 0.000325,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'with a learning rate of 0.000325'."
+            },
+            "weight_decay": {
+                "value": 0.001,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'and a weight decay of 1e-3'."
+            },
+            "scheduler": {
+                "value": "CosineAnnealingWarmupRestarts",
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'combined with the CosineAnnealingWarmupRestarts scheduler [60] for dynamic learning rate adjustment.'"
+            },
+            "scheduler_warmup_steps": {
+                "value": null,
+                "provenance": "UNRESOLVED",
+                "source": "Section V.B names the scheduler but gives no warmup length anywhere."
+            },
+            "scheduler_restart_period": {
+                "value": null,
+                "provenance": "UNRESOLVED",
+                "source": "Section V.B names the scheduler but gives no restart period anywhere."
+            },
+            "gradient_accumulation_steps": {
+                "value": 3,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'we adopted gradient accumulation over 3 steps'."
+            },
+            "gradient_clip_max_norm": {
+                "value": 4.0,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'and gradient clipping with a maximum norm of 4.0.'"
+            },
+            "lambda_recon": {
+                "value": 0.04,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'The coefficients assigned to the ACGA loss and the HGN-EC loss within the total loss function were set to 0.04.'"
+            },
+            "lambda_adv": {
+                "value": 0.04,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'The coefficients assigned to the ACGA loss and the HGN-EC loss within the total loss function were set to 0.04.'"
+            },
+            "lambda_energy": {
+                "value": 0.04,
+                "provenance": "PAPER_FACT",
+                "source": "Section V.B: 'The coefficients assigned to the ACGA loss and the HGN-EC loss within the total loss function were set to 0.04.'"
+            }
+        }
+    }
+}

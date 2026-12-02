@@ -1,0 +1,27 @@
+{
+  "dataset": "cub200",
+  "seed": 2023,
+  "optimizer": "lion",
+  "learning_rate": 0.000325,
+  "base_epochs": 3,
+  "incremental_epochs": 5,
+  "session_accuracies": [
+    76.99,
+    72.57,
+    71.11,
+    66.44,
+    66.11,
+    66.0,
+    63.96,
+    63.63,
+    61.41,
+    61.69,
+    61.51
+  ],
+  "base_accuracy": 76.99,
+  "final_accuracy": 61.51,
+  "mean_accuracy": 66.49,
+  "performance_drop": 15.48,
+  "total_time_minutes": 7.73,
+  "trainable_parameters": 430910
+}
